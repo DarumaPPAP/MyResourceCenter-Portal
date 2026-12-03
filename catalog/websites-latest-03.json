@@ -1288,5 +1288,58 @@
       "Rendering",
       "Optimization"
     ]
+  },
+  {
+    "id": "RES-WEB-72D4339DC74C",
+    "title": "アセット管理をAddressables→Content Directoriesへ移行してみた【Unityゲーム開発者ギルド Advent Calendar 2026】",
+    "url": "https://qiita.com/Aless35/items/050ba1fd0b3a5b4f6710",
+    "canonicalUrl": "https://qiita.com/Aless35/items/050ba1fd0b3a5b4f6710",
+    "publisher": "Qiita",
+    "authors": [
+      "Aless35"
+    ],
+    "publishedAt": "2026-11-30",
+    "kind": "website",
+    "contentType": "technical-article",
+    "category": "Tech",
+    "topics": [],
+    "reviewState": "Triaged",
+    "useState": "Reference",
+    "confidence": "Unverified",
+    "freshness": "Unknown",
+    "tags": [
+      "Unity",
+      "AssetManagement",
+      "Load"
+    ],
+    "previewImage": "assets/generated/link-previews/RES-WEB-72D4339DC74C.webp"
+  },
+  {
+    "id": "RES-WEB-3FBDAC33FDDA",
+    "title": "NTE：マルチプラットフォームの実践・最適化 | Unreal Fest Tokyo 2026",
+    "url": "https://www.docswell.com/s/EpicGamesJapan/58NX2L-2026-12-01-150501",
+    "canonicalUrl": "https://www.docswell.com/s/EpicGamesJapan/58NX2L-NTE_UFTOKYO26",
+    "publisher": "エピック ゲームズ ジャパン",
+    "authors": [
+      "Jinwei Shi",
+      "Zheng Shengwen"
+    ],
+    "publishedAt": "2026-12-01",
+    "kind": "website",
+    "contentType": "presentation",
+    "category": "Tech",
+    "topics": [],
+    "reviewState": "Triaged",
+    "useState": "Reference",
+    "confidence": "Unverified",
+    "freshness": "Unknown",
+    "tags": [
+      "UnrealEngine",
+      "Mobile",
+      "Optimization",
+      "Rendering",
+      "Load"
+    ],
+    "previewImage": "assets/generated/link-previews/RES-WEB-3FBDAC33FDDA.webp"
   }
 ]
