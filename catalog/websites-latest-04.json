@@ -1197,5 +1197,56 @@
       "AI",
       "AIAgent"
     ]
+  },
+  {
+    "id": "RES-WEB-E87327A19AAC",
+    "title": "『モンギル：STAR DIVE』 Anime-Style Look、完成度を超えて魅力へ | Unreal Fest Tokyo 2026",
+    "url": "https://www.docswell.com/s/EpicGamesJapan/K3JXGY-2026-12-01-152149",
+    "canonicalUrl": "https://www.docswell.com/s/EpicGamesJapan/K3JXGY-MONGIL_UFTOKYO26",
+    "publisher": "エピック ゲームズ ジャパン",
+    "authors": [
+      "Ahn WonChul"
+    ],
+    "publishedAt": "2026-12-01",
+    "kind": "website",
+    "contentType": "presentation",
+    "category": "Tech",
+    "topics": [],
+    "reviewState": "Triaged",
+    "useState": "Reference",
+    "confidence": "Unverified",
+    "freshness": "Unknown",
+    "tags": [
+      "UnrealEngine",
+      "Rendering",
+      "Shader"
+    ],
+    "previewImage": "assets/generated/link-previews/RES-WEB-E87327A19AAC.webp"
+  },
+  {
+    "id": "RES-WEB-67019D5EA400",
+    "title": "アニメ調キャラクターと写実的な街並みはどうなじませているのか。「NTE」の夜景や天候，広がる街を軽く美しく見せる工夫を開発チームに聞く［インタビュー］",
+    "url": "https://www.4gamer.net/games/817/G081722/20261127029/",
+    "canonicalUrl": "https://www.4gamer.net/games/817/G081722/20261127029/",
+    "publisher": "4Gamer.net",
+    "authors": [
+      "或鷹"
+    ],
+    "publishedAt": "2026-12-02",
+    "kind": "website",
+    "contentType": "interview",
+    "category": "Tech",
+    "topics": [],
+    "reviewState": "Triaged",
+    "useState": "Reference",
+    "confidence": "Unverified",
+    "freshness": "Unknown",
+    "tags": [
+      "UnrealEngine",
+      "Rendering",
+      "Lighting",
+      "Optimization"
+    ],
+    "previewImage": "assets/generated/link-previews/RES-WEB-67019D5EA400.webp"
   }
 ]

@@ -1268,5 +1268,62 @@
     "tags": [
       "UnrealEngine"
     ]
+  },
+  {
+    "id": "RES-WEB-4EB9D3D08858",
+    "title": "Go × GCPで挑む、品質とスピードを再現するゲームバックエンド組織づくり",
+    "url": "https://tech.sumzap.co.jp/entry/go-gcp-game-backend-engineering",
+    "canonicalUrl": "https://tech.sumzap.co.jp/entry/go-gcp-game-backend-engineering",
+    "publisher": "Sumzap Engineering Blog",
+    "authors": [
+      "朝倉 信晴"
+    ],
+    "publishedAt": "2026-12-01",
+    "kind": "website",
+    "contentType": "technical-article",
+    "category": "Tech",
+    "topics": [
+      "Go",
+      "GCP",
+      "Game backend",
+      "Protocol Buffers",
+      "Cloud Run",
+      "Cloud Spanner"
+    ],
+    "reviewState": "Triaged",
+    "useState": "Reference",
+    "confidence": "Unverified",
+    "freshness": "Unknown",
+    "tags": [],
+    "previewImage": "assets/generated/link-previews/RES-WEB-4EB9D3D08858.webp"
+  },
+  {
+    "id": "RES-WEB-3A0787C4AAC5",
+    "title": "フォトリアルをさらなる高みへ ～「ACE COMBAT 8」 における実装と工夫について～ | Unreal Fest Tokyo 2026",
+    "url": "https://www.docswell.com/s/EpicGamesJapan/ZJWJ4V-2026-12-01-154627",
+    "canonicalUrl": "https://www.docswell.com/s/EpicGamesJapan/ZJWJ4V-ACECOMBAT_UFTOKYO26",
+    "publisher": "エピック ゲームズ ジャパン",
+    "authors": [
+      "安井章",
+      "中村翔",
+      "山之内 みどり",
+      "上西 進也"
+    ],
+    "publishedAt": "2026-12-01",
+    "kind": "website",
+    "contentType": "presentation",
+    "category": "Tech",
+    "topics": [],
+    "reviewState": "Triaged",
+    "useState": "Reference",
+    "confidence": "Unverified",
+    "freshness": "Unknown",
+    "tags": [
+      "UnrealEngine",
+      "Rendering",
+      "Lighting",
+      "Performance"
+    ],
+    "previewImage": "assets/generated/link-previews/RES-WEB-3A0787C4AAC5.webp"
   }
 ]
