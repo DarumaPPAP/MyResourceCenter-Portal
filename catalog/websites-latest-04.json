@@ -1248,5 +1248,57 @@
       "Optimization"
     ],
     "previewImage": "assets/generated/link-previews/RES-WEB-67019D5EA400.webp"
+  },
+  {
+    "id": "RES-WEB-8088FE9DF0FF",
+    "title": "サイバーエージェント、『Unity パフォーマンスチューニング ティップス 2026』を無料公開 モバイルゲーム開発の知見を350ページ超の一冊に",
+    "url": "https://cgworld.jp/flashnews/01-202612-CA-UnityTips.html",
+    "canonicalUrl": "https://cgworld.jp/flashnews/01-202612-CA-UnityTips.html",
+    "publisher": "CGWORLD",
+    "authors": [
+      "unknown"
+    ],
+    "publishedAt": "2026-12-03",
+    "kind": "website",
+    "contentType": "article",
+    "category": "Tech",
+    "topics": [],
+    "reviewState": "Triaged",
+    "useState": "Reference",
+    "confidence": "Unverified",
+    "freshness": "Unknown",
+    "tags": [
+      "Unity",
+      "Performance",
+      "Optimization",
+      "Mobile"
+    ],
+    "previewImage": "assets/generated/link-previews/RES-WEB-8088FE9DF0FF.webp"
+  },
+  {
+    "id": "RES-WEB-AD844698A6C8",
+    "title": "GTA 6 Graphics Rendering: What We Know So Far",
+    "url": "https://ben3d.ca/blog/gta-6-graphics-rendering-what-we-know-so-far",
+    "canonicalUrl": "https://ben3d.ca/blog/gta-6-graphics-rendering-what-we-know-so-far",
+    "publisher": "Ben Houston",
+    "authors": [
+      "Ben Houston"
+    ],
+    "publishedAt": "2026-11-28",
+    "kind": "website",
+    "contentType": "article",
+    "category": "Tech",
+    "topics": [],
+    "reviewState": "Triaged",
+    "useState": "Reference",
+    "confidence": "Unverified",
+    "freshness": "Unknown",
+    "tags": [
+      "Rendering",
+      "RayTracing",
+      "Lighting",
+      "Performance"
+    ],
+    "previewImage": "assets/generated/link-previews/RES-WEB-AD844698A6C8.webp"
   }
 ]
