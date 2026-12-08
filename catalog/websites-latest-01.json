@@ -1324,5 +1324,57 @@
       "Animation"
     ],
     "previewImage": "assets/generated/link-previews/RES-WEB-8D6D6D59FDE3.webp"
+  },
+  {
+    "id": "RES-WEB-0901726079B4",
+    "title": "「DirectX 12」でニューラルレンダリングなどの行列演算を、GPUメーカーを問わず共通のコードで書ける。「Shader Model 6.10」が製品版のゲームで利用可能",
+    "url": "https://gamemakers.jp/article/2026_12_03_152854/",
+    "canonicalUrl": "https://gamemakers.jp/article/2026_12_03_152854/",
+    "publisher": "ゲームメーカーズ",
+    "authors": [
+      "unknown"
+    ],
+    "publishedAt": "2026-12-03",
+    "kind": "website",
+    "contentType": "news",
+    "category": "Tech",
+    "topics": [],
+    "reviewState": "Triaged",
+    "useState": "Reference",
+    "confidence": "Unverified",
+    "freshness": "Unknown",
+    "tags": [
+      "DirectX",
+      "Shader",
+      "Rendering",
+      "MachineLearning"
+    ],
+    "previewImage": "assets/generated/link-previews/RES-WEB-0901726079B4.webp"
+  },
+  {
+    "id": "RES-WEB-464268FEF865",
+    "title": "Unreal Engine 5でシーケンスを自動構築する",
+    "url": "https://www.monolithsoft.co.jp/techblog/articles/000682.html",
+    "canonicalUrl": "https://www.monolithsoft.co.jp/techblog/articles/000682.html",
+    "publisher": "モノリスソフト",
+    "authors": [
+      "石垣"
+    ],
+    "publishedAt": "2026-12-07",
+    "kind": "website",
+    "contentType": "article",
+    "category": "Tech",
+    "topics": [],
+    "reviewState": "Triaged",
+    "useState": "Reference",
+    "confidence": "Unverified",
+    "freshness": "Unknown",
+    "tags": [
+      "UnrealEngine",
+      "Editor",
+      "Animation",
+      "Camera"
+    ],
+    "previewImage": "assets/generated/link-previews/RES-WEB-464268FEF865.webp"
   }
 ]

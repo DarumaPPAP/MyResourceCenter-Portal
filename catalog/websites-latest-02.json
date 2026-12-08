@@ -1325,5 +1325,81 @@
       "Performance"
     ],
     "previewImage": "assets/generated/link-previews/RES-WEB-3A0787C4AAC5.webp"
+  },
+  {
+    "id": "RES-WEB-0BC83911A794",
+    "title": "Tight Bounding Boxes for Voxels and Bricks in a Signed Distance Field Ray Tracer",
+    "url": "https://research.nvidia.com/publication/2023-05_tight-bounding-boxes-voxels-and-bricks-signed-distance-field-ray-tracer",
+    "canonicalUrl": "https://research.nvidia.com/publication/2023-05_tight-bounding-boxes-voxels-and-bricks-signed-distance-field-ray-tracer",
+    "publisher": "NVIDIA",
+    "authors": [
+      "Herman Hansson-Söderlund",
+      "Tomas Akenine-Möller"
+    ],
+    "publishedAt": "2023-05-10",
+    "kind": "website",
+    "contentType": "scholarly-article",
+    "category": "Tech",
+    "topics": [],
+    "reviewState": "Triaged",
+    "useState": "Reference",
+    "confidence": "Unverified",
+    "freshness": "Unknown",
+    "tags": [
+      "Rendering",
+      "RayTracing",
+      "Voxel",
+      "Optimization",
+      "NVIDIA"
+    ],
+    "previewImage": "assets/generated/link-previews/RES-WEB-0BC83911A794.webp"
+  },
+  {
+    "id": "RES-WEB-03A0C8D69682",
+    "title": "ゲーム開発の現場で考えたチームづくり",
+    "url": "https://qiita.com/s9i/items/2134a314f2d8bc283a1d",
+    "canonicalUrl": "https://qiita.com/s9i/items/2134a314f2d8bc283a1d",
+    "publisher": "Qiita",
+    "authors": [
+      "s9i"
+    ],
+    "publishedAt": "2026-12-06",
+    "kind": "website",
+    "contentType": "article",
+    "category": "Idea",
+    "topics": [],
+    "reviewState": "Triaged",
+    "useState": "Reference",
+    "confidence": "Unverified",
+    "freshness": "Unknown",
+    "tags": [],
+    "previewImage": "assets/generated/link-previews/RES-WEB-03A0C8D69682.webp"
+  },
+  {
+    "id": "RES-WEB-8E16A9120F1C",
+    "title": "UE5作品のSwitch 2移植事例やCD PROJEKT REDによるクロスシミュ解説の講演も。「Digital Dragons 2026」のアーカイブ動画が公開",
+    "url": "https://gamemakers.jp/article/2026_12_06_152991/",
+    "canonicalUrl": "https://gamemakers.jp/article/2026_12_06_152991/",
+    "publisher": "ゲームメーカーズ",
+    "authors": [
+      "unknown"
+    ],
+    "publishedAt": "2026-12-06",
+    "kind": "website",
+    "contentType": "news",
+    "category": "Tech",
+    "topics": [],
+    "reviewState": "Triaged",
+    "useState": "Reference",
+    "confidence": "Unverified",
+    "freshness": "Unknown",
+    "tags": [
+      "UnrealEngine",
+      "Rendering",
+      "Optimization",
+      "Physics",
+      "Performance"
+    ],
+    "previewImage": "assets/generated/link-previews/RES-WEB-8E16A9120F1C.webp"
   }
 ]
