@@ -1300,5 +1300,98 @@
       "Performance"
     ],
     "previewImage": "assets/generated/link-previews/RES-WEB-AD844698A6C8.webp"
+  },
+  {
+    "id": "RES-WEB-864DA8998E43",
+    "title": "シーン管理と画面遷移を1本のツリーに統合。サムザップ、内製のUnity向け画面遷移フレームワーク「Spica.Navigation」の設計をブログで解説",
+    "url": "https://gamemakers.jp/article/2026_11_11_150171/",
+    "canonicalUrl": "https://gamemakers.jp/article/2026_11_11_150171/",
+    "publisher": "ゲームメーカーズ",
+    "authors": [
+      "unknown"
+    ],
+    "publishedAt": "2026-11-11",
+    "kind": "website",
+    "contentType": "news",
+    "category": "Tech",
+    "topics": [],
+    "reviewState": "Triaged",
+    "useState": "Reference",
+    "confidence": "Unverified",
+    "freshness": "Unknown",
+    "tags": [
+      "Unity",
+      "UI",
+      "Editor"
+    ],
+    "previewImage": "assets/generated/link-previews/RES-WEB-864DA8998E43.webp"
+  },
+  {
+    "id": "RES-WEB-29EF45FFF612",
+    "title": "実機の描画不具合をリビルドなしで検証し、1時間弱で回避策を発見。「RenderDoc」「Claude Code」の連携手法をサイバーエージェント「コアテク」が解説",
+    "url": "https://gamemakers.jp/article/2026_11_10_148518/",
+    "canonicalUrl": "https://gamemakers.jp/article/2026_11_10_148518/",
+    "publisher": "ゲームメーカーズ",
+    "authors": [
+      "unknown"
+    ],
+    "publishedAt": "2026-11-10",
+    "kind": "website",
+    "contentType": "news",
+    "category": "Tech",
+    "topics": [],
+    "reviewState": "Triaged",
+    "useState": "Reference",
+    "confidence": "Unverified",
+    "freshness": "Unknown",
+    "tags": [
+      "Rendering",
+      "Shader",
+      "AI",
+      "AIAgent"
+    ],
+    "previewImage": "assets/generated/link-previews/RES-WEB-29EF45FFF612.webp"
+  },
+  {
+    "id": "RES-WEB-CAFE1C5E8FE0",
+    "title": "「ドーパミン出たわ」って本当？ 「来た！」と思う瞬間を、報酬予測から考える",
+    "url": "https://qiita.com/fk_chang/items/f82279c10f06244852c0",
+    "canonicalUrl": "https://qiita.com/fk_chang/items/f82279c10f06244852c0",
+    "publisher": "Qiita",
+    "authors": [
+      "fk_chang"
+    ],
+    "publishedAt": "2026-12-09",
+    "kind": "website",
+    "contentType": "article",
+    "category": "Idea",
+    "topics": [],
+    "reviewState": "Triaged",
+    "useState": "Reference",
+    "confidence": "Unverified",
+    "freshness": "Unknown",
+    "tags": [],
+    "previewImage": "assets/generated/link-previews/RES-WEB-CAFE1C5E8FE0.webp"
+  },
+  {
+    "id": "RES-WEB-06C14AF199CA",
+    "title": "ハッシュ化 / SHA-256 をアルゴリズムからきちんと理解する",
+    "url": "https://qiita.com/takaminmin/items/698dad16a0d3a654b7e5",
+    "canonicalUrl": "https://qiita.com/takaminmin/items/698dad16a0d3a654b7e5",
+    "publisher": "Qiita",
+    "authors": [
+      "takaminmin"
+    ],
+    "publishedAt": "2024-06-10",
+    "kind": "website",
+    "contentType": "article",
+    "category": "Tech",
+    "topics": [],
+    "reviewState": "Triaged",
+    "useState": "Reference",
+    "confidence": "Unverified",
+    "freshness": "Unknown",
+    "tags": [],
+    "previewImage": "assets/generated/link-previews/RES-WEB-06C14AF199CA.webp"
   }
 ]

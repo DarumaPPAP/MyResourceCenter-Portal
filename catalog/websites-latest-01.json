@@ -1376,5 +1376,100 @@
       "Camera"
     ],
     "previewImage": "assets/generated/link-previews/RES-WEB-464268FEF865.webp"
+  },
+  {
+    "id": "RES-WEB-9B679AF13F67",
+    "title": "How to Vulkan in 2026",
+    "url": "https://www.howtovulkan.com/",
+    "canonicalUrl": "https://www.howtovulkan.com/",
+    "publisher": "How to Vulkan",
+    "authors": [
+      "Sascha Willems"
+    ],
+    "publishedAt": "2026-01-03",
+    "kind": "website",
+    "contentType": "technical-tutorial",
+    "category": "Tech",
+    "topics": [],
+    "reviewState": "Triaged",
+    "useState": "Reference",
+    "confidence": "Unverified",
+    "freshness": "Unknown",
+    "tags": [
+      "Vulkan",
+      "Rendering",
+      "Shader"
+    ]
+  },
+  {
+    "id": "RES-WEB-FD2C93EBB655",
+    "title": "ライティングの物理学",
+    "url": "https://info.pict-pe.com/lab/%E3%83%A9%E3%82%A4%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E3%81%AE%E7%89%A9%E7%90%86%E5%AD%A6%E5%88%9D%E7%B4%9A%E7%B7%A8",
+    "canonicalUrl": "https://info.pict-pe.com/lab/%E3%83%A9%E3%82%A4%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E3%81%AE%E7%89%A9%E7%90%86%E5%AD%A6%E5%88%9D%E7%B4%9A%E7%B7%A8",
+    "publisher": "株式会社Pict",
+    "authors": [
+      "株式会社Pict"
+    ],
+    "publishedAt": "2026-07-30",
+    "kind": "website",
+    "contentType": "technical-article",
+    "category": "Tech",
+    "topics": [],
+    "reviewState": "Triaged",
+    "useState": "Reference",
+    "confidence": "Unverified",
+    "freshness": "Unknown",
+    "tags": [
+      "Lighting",
+      "Physics"
+    ],
+    "previewImage": "assets/generated/link-previews/RES-WEB-FD2C93EBB655.webp"
+  },
+  {
+    "id": "RES-WEB-E94A0A1533E1",
+    "title": "PS5の4K描画で約5ミリ秒のパフォーマンスを実現。Activision、CoD向けレンダリング技術「AVBOIT」の解説資料を公開",
+    "url": "https://gamemakers.jp/article/2026_05_28_138588/",
+    "canonicalUrl": "https://gamemakers.jp/article/2026_05_28_138588/",
+    "publisher": "ゲームメーカーズ",
+    "authors": [
+      "unknown"
+    ],
+    "publishedAt": "2026-05-28",
+    "kind": "website",
+    "contentType": "article",
+    "category": "Tech",
+    "topics": [],
+    "reviewState": "Triaged",
+    "useState": "Reference",
+    "confidence": "Unverified",
+    "freshness": "Unknown",
+    "tags": [
+      "Rendering",
+      "Transparency",
+      "Voxel",
+      "Performance"
+    ],
+    "previewImage": "assets/generated/link-previews/RES-WEB-E94A0A1533E1.webp"
+  },
+  {
+    "id": "RES-WEB-5D5A84C1E29A",
+    "title": "暗号技術におけるハッシュ化の解説：仕組みやアルゴリズムから実際の活用例まで",
+    "url": "https://www.splunk.com/ja_jp/blog/security/hashing-cryptography.html",
+    "canonicalUrl": "https://www.splunk.com/ja_jp/blog/security/hashing-cryptography.html",
+    "publisher": "Splunk",
+    "authors": [
+      "Laiba Siddiqui"
+    ],
+    "publishedAt": "2026-06-03",
+    "kind": "website",
+    "contentType": "article",
+    "category": "Tech",
+    "topics": [],
+    "reviewState": "Triaged",
+    "useState": "Reference",
+    "confidence": "Unverified",
+    "freshness": "Unknown",
+    "tags": [],
+    "previewImage": "assets/generated/link-previews/RES-WEB-5D5A84C1E29A.webp"
   }
 ]
