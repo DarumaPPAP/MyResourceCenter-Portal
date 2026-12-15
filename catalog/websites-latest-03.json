@@ -1341,5 +1341,88 @@
       "Load"
     ],
     "previewImage": "assets/generated/link-previews/RES-WEB-3FBDAC33FDDA.webp"
+  },
+  {
+    "id": "RES-WEB-15295053CA89",
+    "title": "【Unity】正式リリースされた公式 Unity CLI の概要、サードパーティ製CLI/MCP とどちらを使うべきか",
+    "url": "https://light11.hatenadiary.com/entry/2026/12/03/135717",
+    "canonicalUrl": "https://light11.hatenadiary.com/entry/2026/12/03/135717",
+    "publisher": "LIGHT11",
+    "authors": [
+      "unknown"
+    ],
+    "publishedAt": "2026-12-03",
+    "kind": "website",
+    "contentType": "article",
+    "category": "Tech",
+    "topics": [],
+    "reviewState": "Triaged",
+    "useState": "Reference",
+    "confidence": "Unverified",
+    "freshness": "Unknown",
+    "tags": [
+      "Unity",
+      "Editor",
+      "AIAgent"
+    ],
+    "previewImage": "assets/generated/link-previews/RES-WEB-15295053CA89.webp"
+  },
+  {
+    "id": "RES-WEB-6352A2B10C21",
+    "title": "「Vulkan」に移行した『ドラゴンクエストウォーク』、スキル演出中に60fpsに届かないフレームの割合が59%→4%に。Googleがブログ記事で解説",
+    "url": "https://gamemakers.jp/article/2026_12_07_153103/",
+    "canonicalUrl": "https://gamemakers.jp/article/2026_12_07_153103/",
+    "publisher": "ゲームメーカーズ",
+    "authors": [
+      "unknown"
+    ],
+    "publishedAt": "2026-12-07",
+    "kind": "website",
+    "contentType": "news",
+    "category": "Tech",
+    "topics": [],
+    "reviewState": "Triaged",
+    "useState": "Reference",
+    "confidence": "Unverified",
+    "freshness": "Unknown",
+    "tags": [
+      "Vulkan",
+      "Rendering",
+      "Mobile",
+      "Performance",
+      "Optimization"
+    ],
+    "previewImage": "assets/generated/link-previews/RES-WEB-6352A2B10C21.webp"
+  },
+  {
+    "id": "RES-WEB-A1B440D893EF",
+    "title": "Turning a frozen diffusion transformer into a high-fidelity, controllable renderer",
+    "url": "https://gpuopen.com/learn/dags-generative-rendering-research/",
+    "canonicalUrl": "https://gpuopen.com/learn/dags-generative-rendering-research/",
+    "publisher": "AMD GPUOpen",
+    "authors": [
+      "Karthik Mohan Kumar",
+      "Damian Andrysiak",
+      "Pedro Antonio Pena",
+      "Kunal Tyagi",
+      "Rama Harihara"
+    ],
+    "publishedAt": "2026-12-07",
+    "kind": "website",
+    "contentType": "article",
+    "category": "Tech",
+    "topics": [],
+    "reviewState": "Triaged",
+    "useState": "Reference",
+    "confidence": "Unverified",
+    "freshness": "Unknown",
+    "tags": [
+      "AMD",
+      "Rendering",
+      "MachineLearning",
+      "RayTracing",
+      "Lighting"
+    ],
+    "previewImage": "assets/generated/link-previews/RES-WEB-A1B440D893EF.webp"
   }
 ]
