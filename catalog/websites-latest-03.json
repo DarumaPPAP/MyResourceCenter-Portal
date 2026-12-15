@@ -1424,5 +1424,85 @@
       "Lighting"
     ],
     "previewImage": "assets/generated/link-previews/RES-WEB-A1B440D893EF.webp"
+  },
+  {
+    "id": "RES-WEB-183BEDA84733",
+    "title": "マズルフラッシュにも影を付ける。『Gears of War: E-Day』での「MegaLights」活用など、開発元がUE5技術の数々を語った配信アーカイブが公開中",
+    "url": "https://gamemakers.jp/article/2026_11_09_149945/",
+    "canonicalUrl": "https://gamemakers.jp/article/2026_11_09_149945/",
+    "publisher": "ゲームメーカーズ",
+    "authors": [
+      "unknown"
+    ],
+    "publishedAt": "2026-11-09",
+    "kind": "website",
+    "contentType": "news",
+    "category": "Tech",
+    "topics": [],
+    "reviewState": "Triaged",
+    "useState": "Reference",
+    "confidence": "Unverified",
+    "freshness": "Unknown",
+    "tags": [
+      "UnrealEngine",
+      "Rendering",
+      "Lighting",
+      "Optimization"
+    ],
+    "previewImage": "assets/generated/link-previews/RES-WEB-183BEDA84733.webp"
+  },
+  {
+    "id": "RES-WEB-954D8AFDE034",
+    "title": "Unreal MCP",
+    "url": "https://dev.epicgames.com/documentation/unreal-engine/unreal-mcp-in-unreal-editor?lang=ja",
+    "canonicalUrl": "https://dev.epicgames.com/documentation/unreal-engine/unreal-mcp-in-unreal-editor?lang=ja",
+    "publisher": "Epic Games",
+    "authors": [
+      "Epic Games"
+    ],
+    "publishedAt": "2026-11-10",
+    "kind": "website",
+    "contentType": "documentation",
+    "category": "Tech",
+    "topics": [],
+    "reviewState": "Triaged",
+    "useState": "Reference",
+    "confidence": "Unverified",
+    "freshness": "Unknown",
+    "tags": [
+      "UnrealEngine",
+      "AIAgent",
+      "Editor"
+    ],
+    "previewImage": "assets/generated/link-previews/RES-WEB-954D8AFDE034.webp"
+  },
+  {
+    "id": "RES-WEB-D54DE5B65791",
+    "title": "Virtual Shadow Maps",
+    "url": "https://graphics-programming.org/blog/virtual-shadow-maps",
+    "canonicalUrl": "https://graphics-programming.org/blog/virtual-shadow-maps",
+    "publisher": "Graphics Programming Discord",
+    "authors": [
+      "Matěj Sakmary",
+      "Jaker",
+      "Justin Hall",
+      "LVSTRI"
+    ],
+    "publishedAt": "2026-10-12",
+    "kind": "website",
+    "contentType": "article",
+    "category": "Tech",
+    "topics": [],
+    "reviewState": "Triaged",
+    "useState": "Reference",
+    "confidence": "Unverified",
+    "freshness": "Unknown",
+    "tags": [
+      "Rendering",
+      "Lighting",
+      "Memory",
+      "Optimization"
+    ],
+    "previewImage": "assets/generated/link-previews/RES-WEB-D54DE5B65791.webp"
   }
 ]

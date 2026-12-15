@@ -1401,5 +1401,100 @@
       "Performance"
     ],
     "previewImage": "assets/generated/link-previews/RES-WEB-8E16A9120F1C.webp"
+  },
+  {
+    "id": "RES-WEB-B3BB7FF9245A",
+    "title": "UE6で完全移行が決まった「Verse」の基本をおさらい。Epic GamesのVerseエバンジェリストが解説する、プログラミング言語としての特徴【Unreal Fest Tokyo 2026】",
+    "url": "https://gamemakers.jp/article/2026_11_05_149373/",
+    "canonicalUrl": "https://gamemakers.jp/article/2026_11_05_149373/",
+    "publisher": "ゲームメーカーズ",
+    "authors": [
+      "神谷 優斗"
+    ],
+    "publishedAt": "2026-11-05",
+    "kind": "website",
+    "contentType": "conference-report",
+    "category": "Tech",
+    "topics": [],
+    "reviewState": "Triaged",
+    "useState": "Reference",
+    "confidence": "Unverified",
+    "freshness": "Unknown",
+    "tags": [
+      "UnrealEngine"
+    ],
+    "previewImage": "assets/generated/link-previews/RES-WEB-B3BB7FF9245A.webp"
+  },
+  {
+    "id": "RES-WEB-85150A7FEB5B",
+    "title": "AI エージェントで PIX を使用する",
+    "url": "https://learn.microsoft.com/ja-jp/windows/pix/agentic-tooling/use-pix-with-ai-agents",
+    "canonicalUrl": "https://learn.microsoft.com/ja-jp/windows/pix/agentic-tooling/use-pix-with-ai-agents",
+    "publisher": "Microsoft Learn",
+    "authors": [
+      "Austin Kinross"
+    ],
+    "publishedAt": "2026-10-27",
+    "kind": "website",
+    "contentType": "documentation",
+    "category": "Tech",
+    "topics": [],
+    "reviewState": "Triaged",
+    "useState": "Reference",
+    "confidence": "Unverified",
+    "freshness": "Unknown",
+    "tags": [
+      "DirectX",
+      "Performance",
+      "AIAgent",
+      "Shader"
+    ],
+    "previewImage": "assets/generated/link-previews/RES-WEB-85150A7FEB5B.webp"
+  },
+  {
+    "id": "RES-WEB-F38C3D6530C3",
+    "title": "AddressableでAssetBundleを暗号化して扱う",
+    "url": "https://qiita.com/nigiri/items/c9cc2efee76a81fc2a0e",
+    "canonicalUrl": "https://qiita.com/nigiri/items/c9cc2efee76a81fc2a0e",
+    "publisher": "Qiita",
+    "authors": [
+      "nigiri"
+    ],
+    "publishedAt": "2022-01-18",
+    "kind": "website",
+    "contentType": "article",
+    "category": "Tech",
+    "topics": [],
+    "reviewState": "Triaged",
+    "useState": "Reference",
+    "confidence": "Unverified",
+    "freshness": "Unknown",
+    "tags": [
+      "Unity",
+      "AssetManagement",
+      "Load"
+    ],
+    "previewImage": "assets/generated/link-previews/RES-WEB-F38C3D6530C3.webp"
+  },
+  {
+    "id": "RES-WEB-7846CF18E5D9",
+    "title": "ハッシュアルゴリズムまとめ",
+    "url": "https://zenn.dev/tajicode/articles/da1381c439ad27",
+    "canonicalUrl": "https://zenn.dev/tajicode/articles/da1381c439ad27",
+    "publisher": "Zenn",
+    "authors": [
+      "tajima"
+    ],
+    "publishedAt": "2025-09-24",
+    "kind": "website",
+    "contentType": "article",
+    "category": "Tech",
+    "topics": [],
+    "reviewState": "Triaged",
+    "useState": "Reference",
+    "confidence": "Unverified",
+    "freshness": "Unknown",
+    "tags": [],
+    "previewImage": "assets/generated/link-previews/RES-WEB-7846CF18E5D9.webp"
   }
 ]
