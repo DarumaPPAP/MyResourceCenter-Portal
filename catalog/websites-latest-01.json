@@ -1471,5 +1471,30 @@
     "freshness": "Unknown",
     "tags": [],
     "previewImage": "assets/generated/link-previews/RES-WEB-5D5A84C1E29A.webp"
+  },
+  {
+    "id": "RES-WEB-EBF3CFC85A2A",
+    "title": "AIによる自律的なテスト実行の現在地",
+    "url": "https://speakerdeck.com/mineo_matsuya/ai-niyoru-jiritsutekina-tesuto-jikkou-no-genzaichi-pptx",
+    "canonicalUrl": "https://speakerdeck.com/mineo_matsuya/ai-niyoru-jiritsutekina-tesuto-jikkou-no-genzaichi-pptx",
+    "publisher": "Speaker Deck",
+    "authors": [
+      "松谷 峰生"
+    ],
+    "publishedAt": "2026-12-06",
+    "kind": "website",
+    "contentType": "presentation",
+    "category": "Tech",
+    "topics": [],
+    "reviewState": "Triaged",
+    "useState": "Reference",
+    "confidence": "Unverified",
+    "freshness": "Unknown",
+    "tags": [
+      "AI",
+      "AIAgent",
+      "LLM"
+    ],
+    "previewImage": "assets/generated/link-previews/RES-WEB-EBF3CFC85A2A.webp"
   }
 ]

@@ -1393,5 +1393,31 @@
     "freshness": "Unknown",
     "tags": [],
     "previewImage": "assets/generated/link-previews/RES-WEB-06C14AF199CA.webp"
+  },
+  {
+    "id": "RES-WEB-3A0A5B4BAF74",
+    "title": "Lessons",
+    "url": "https://jjbannister.github.io/tinydiffrast/",
+    "canonicalUrl": "https://jjbannister.github.io/tinydiffrast/",
+    "publisher": "TinyDiffRast",
+    "authors": [
+      "Jordan J. Bannister"
+    ],
+    "publishedAt": "2024-10-18",
+    "kind": "website",
+    "contentType": "technical-tutorial",
+    "category": "Tech",
+    "topics": [],
+    "reviewState": "Triaged",
+    "useState": "Reference",
+    "confidence": "Unverified",
+    "freshness": "Unknown",
+    "tags": [
+      "Rendering",
+      "MachineLearning",
+      "Mesh",
+      "Lighting",
+      "Camera"
+    ]
   }
 ]
