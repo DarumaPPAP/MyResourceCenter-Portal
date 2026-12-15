@@ -1504,5 +1504,31 @@
       "Optimization"
     ],
     "previewImage": "assets/generated/link-previews/RES-WEB-D54DE5B65791.webp"
+  },
+  {
+    "id": "RES-WEB-C594DEADAC20",
+    "title": "『呪術廻戦 ファントムパレード』シネマティックシーンの3D対応 ~Spineと3Dキャラクターをなじませるまで~",
+    "url": "https://tech.sumzap.co.jp/entry/3d-cinematic-scene-in-jujutsuphanpara",
+    "canonicalUrl": "https://tech.sumzap.co.jp/entry/3d-cinematic-scene-in-jujutsuphanpara",
+    "publisher": "Sumzap Engineering Blog",
+    "authors": [
+      "unknown"
+    ],
+    "publishedAt": "2026-12-08",
+    "kind": "website",
+    "contentType": "article",
+    "category": "Tech",
+    "topics": [],
+    "reviewState": "Triaged",
+    "useState": "Reference",
+    "confidence": "Unverified",
+    "freshness": "Unknown",
+    "tags": [
+      "Unity",
+      "Rendering",
+      "Animation",
+      "Camera"
+    ],
+    "previewImage": "assets/generated/link-previews/RES-WEB-C594DEADAC20.webp"
   }
 ]
