@@ -1419,5 +1419,81 @@
       "Lighting",
       "Camera"
     ]
+  },
+  {
+    "id": "RES-WEB-14F247651756",
+    "title": "URPのForward+をコードで理解する",
+    "url": "https://zenn.dev/ny111/articles/urp-forward-plus",
+    "canonicalUrl": "https://zenn.dev/ny111/articles/urp-forward-plus",
+    "publisher": "Zenn",
+    "authors": [
+      "nakata_yusuke"
+    ],
+    "publishedAt": "2026-12-22",
+    "kind": "website",
+    "contentType": "article",
+    "category": "Tech",
+    "topics": [],
+    "reviewState": "Triaged",
+    "useState": "Reference",
+    "confidence": "Unverified",
+    "freshness": "Unknown",
+    "tags": [
+      "Unity",
+      "URP",
+      "Lighting",
+      "Rendering"
+    ],
+    "previewImage": "assets/generated/link-previews/RES-WEB-14F247651756.webp"
+  },
+  {
+    "id": "RES-WEB-959221633AD4",
+    "title": "Unity6からRenderGraphを使いこなそう ー 基本機能編",
+    "url": "https://blog.sge-coretech.com/entry/2024/06/04/171757",
+    "canonicalUrl": "https://blog.sge-coretech.com/entry/2024/06/04/171757",
+    "publisher": "CORETECH ENGINEER BLOG",
+    "authors": [
+      "チャン ユービン"
+    ],
+    "publishedAt": "2024-06-04",
+    "kind": "website",
+    "contentType": "article",
+    "category": "Tech",
+    "topics": [],
+    "reviewState": "Triaged",
+    "useState": "Reference",
+    "confidence": "Unverified",
+    "freshness": "Unknown",
+    "tags": [
+      "Unity",
+      "RenderGraph",
+      "URP"
+    ],
+    "previewImage": "assets/generated/link-previews/RES-WEB-959221633AD4.webp"
+  },
+  {
+    "id": "RES-WEB-8A86F13C5D7C",
+    "title": "Unity6からRenderGraphを使いこなそう！応用実装編4「SubPass/NativeRenderPassの仕組み」",
+    "url": "https://blog.sge-coretech.com/entry/2025/05/07/142406",
+    "canonicalUrl": "https://blog.sge-coretech.com/entry/2025/05/07/142406",
+    "publisher": "CORETECH ENGINEER BLOG",
+    "authors": [
+      "チャン ユービン"
+    ],
+    "publishedAt": "2025-05-07",
+    "kind": "website",
+    "contentType": "article",
+    "category": "Tech",
+    "topics": [],
+    "reviewState": "Triaged",
+    "useState": "Reference",
+    "confidence": "Unverified",
+    "freshness": "Unknown",
+    "tags": [
+      "Unity",
+      "RenderGraph",
+      "URP"
+    ],
+    "previewImage": "assets/generated/link-previews/RES-WEB-8A86F13C5D7C.webp"
   }
 ]

@@ -1496,5 +1496,81 @@
       "LLM"
     ],
     "previewImage": "assets/generated/link-previews/RES-WEB-EBF3CFC85A2A.webp"
+  },
+  {
+    "id": "RES-WEB-E9C63FF6DB75",
+    "title": "第1章 Unity 6 Render Graph タイルメモリ最適化",
+    "url": "https://cyberagentgameentertainment.github.io/UnityPerformanceTuningTips2026/ja/kiyohara-takayuki-1.html",
+    "canonicalUrl": "https://cyberagentgameentertainment.github.io/UnityPerformanceTuningTips2026/ja/kiyohara-takayuki-1.html",
+    "publisher": "サイバーエージェント ゲーム・エンターテイメント事業部",
+    "authors": [
+      "清原 隆行"
+    ],
+    "publishedAt": "2026-11-11",
+    "kind": "website",
+    "contentType": "web-book",
+    "category": "Tech",
+    "topics": [],
+    "reviewState": "Triaged",
+    "useState": "Reference",
+    "confidence": "Unverified",
+    "freshness": "Unknown",
+    "tags": [
+      "Unity",
+      "RenderGraph",
+      "Mobile",
+      "Memory",
+      "Optimization"
+    ]
+  },
+  {
+    "id": "RES-WEB-47D35EA17D96",
+    "title": "Unity6からRenderGraphを使いこなそう！応用実装編1「RenderPassの構築」",
+    "url": "https://blog.sge-coretech.com/entry/2024/09/11/105032",
+    "canonicalUrl": "https://blog.sge-coretech.com/entry/2024/09/11/105032",
+    "publisher": "CORETECH ENGINEER BLOG",
+    "authors": [
+      "チャン ユービン"
+    ],
+    "publishedAt": "2024-09-11",
+    "kind": "website",
+    "contentType": "article",
+    "category": "Tech",
+    "topics": [],
+    "reviewState": "Triaged",
+    "useState": "Reference",
+    "confidence": "Unverified",
+    "freshness": "Unknown",
+    "tags": [
+      "Unity",
+      "RenderGraph",
+      "URP"
+    ],
+    "previewImage": "assets/generated/link-previews/RES-WEB-47D35EA17D96.webp"
+  },
+  {
+    "id": "RES-WEB-5F74FF4B2478",
+    "title": "Unity6 RenderGraphでcameraColorを差し替えて戻しBlitを回避する手法",
+    "url": "https://blog.sge-coretech.com/entry/2025/09/12/122325",
+    "canonicalUrl": "https://blog.sge-coretech.com/entry/2025/09/12/122325",
+    "publisher": "CORETECH ENGINEER BLOG",
+    "authors": [
+      "チャン ユービン"
+    ],
+    "publishedAt": "2025-09-12",
+    "kind": "website",
+    "contentType": "article",
+    "category": "Tech",
+    "topics": [],
+    "reviewState": "Triaged",
+    "useState": "Reference",
+    "confidence": "Unverified",
+    "freshness": "Unknown",
+    "tags": [
+      "Unity",
+      "RenderGraph",
+      "URP"
+    ],
+    "previewImage": "assets/generated/link-previews/RES-WEB-5F74FF4B2478.webp"
   }
 ]
