@@ -1530,5 +1530,107 @@
       "Camera"
     ],
     "previewImage": "assets/generated/link-previews/RES-WEB-C594DEADAC20.webp"
+  },
+  {
+    "id": "RES-WEB-2C79D38CE4C5",
+    "title": "【Unity】壊れにくく、中身が見える。セーブデータ管理プラグイン「Saven」をリリースしました",
+    "url": "https://qiita.com/IShix/items/12eaf93cc9d1090de6b0",
+    "canonicalUrl": "https://qiita.com/IShix/items/12eaf93cc9d1090de6b0",
+    "publisher": "Qiita",
+    "authors": [
+      "IShix"
+    ],
+    "publishedAt": "2026-12-21",
+    "kind": "website",
+    "contentType": "article",
+    "category": "Tech",
+    "topics": [],
+    "reviewState": "Triaged",
+    "useState": "Reference",
+    "confidence": "Unverified",
+    "freshness": "Unknown",
+    "tags": [
+      "Unity",
+      "C#"
+    ],
+    "previewImage": "assets/generated/link-previews/RES-WEB-2C79D38CE4C5.webp"
+  },
+  {
+    "id": "RES-WEB-E82C4FD6CC11",
+    "title": "第3章 URPのFinalBlitPassを省略する方法",
+    "url": "https://cyberagentgameentertainment.github.io/UnityPerformanceTuningTips2026/ja/zhang-yubing-2.html",
+    "canonicalUrl": "https://cyberagentgameentertainment.github.io/UnityPerformanceTuningTips2026/ja/zhang-yubing-2.html",
+    "publisher": "サイバーエージェント ゲーム・エンターテイメント事業部",
+    "authors": [
+      "チャン ユービン"
+    ],
+    "publishedAt": "2026-11-11",
+    "kind": "website",
+    "contentType": "web-book",
+    "category": "Tech",
+    "topics": [],
+    "reviewState": "Triaged",
+    "useState": "Reference",
+    "confidence": "Unverified",
+    "freshness": "Unknown",
+    "tags": [
+      "Unity",
+      "URP",
+      "Optimization"
+    ]
+  },
+  {
+    "id": "RES-WEB-5901FCFD95F5",
+    "title": "Unity6からRenderGraphを使いこなそう！応用実装編3「FrameBufferFetch」",
+    "url": "https://blog.sge-coretech.com/entry/2025/02/21/165851",
+    "canonicalUrl": "https://blog.sge-coretech.com/entry/2025/02/21/165851",
+    "publisher": "CORETECH ENGINEER BLOG",
+    "authors": [
+      "チャン ユービン"
+    ],
+    "publishedAt": "2025-02-21",
+    "kind": "website",
+    "contentType": "article",
+    "category": "Tech",
+    "topics": [],
+    "reviewState": "Triaged",
+    "useState": "Reference",
+    "confidence": "Unverified",
+    "freshness": "Unknown",
+    "tags": [
+      "Unity",
+      "RenderGraph",
+      "URP",
+      "Mobile",
+      "Optimization"
+    ],
+    "previewImage": "assets/generated/link-previews/RES-WEB-5901FCFD95F5.webp"
+  },
+  {
+    "id": "RES-WEB-CD4871AC349C",
+    "title": "RenderGraphのメモリ帯域削減 ― SoCのメモリ階層から実機計測まで",
+    "url": "https://zenn.dev/applibot_tech/articles/rendergraph-memory-bandwidth",
+    "canonicalUrl": "https://zenn.dev/applibot_tech/articles/rendergraph-memory-bandwidth",
+    "publisher": "Zenn",
+    "authors": [
+      "nakata_yusuke"
+    ],
+    "publishedAt": "2026-09-30",
+    "kind": "website",
+    "contentType": "article",
+    "category": "Tech",
+    "topics": [],
+    "reviewState": "Triaged",
+    "useState": "Reference",
+    "confidence": "Unverified",
+    "freshness": "Unknown",
+    "tags": [
+      "Unity",
+      "RenderGraph",
+      "Mobile",
+      "Performance",
+      "Memory"
+    ],
+    "previewImage": "assets/generated/link-previews/RES-WEB-CD4871AC349C.webp"
   }
 ]

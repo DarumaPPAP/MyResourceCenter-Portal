@@ -1496,5 +1496,103 @@
     "freshness": "Unknown",
     "tags": [],
     "previewImage": "assets/generated/link-previews/RES-WEB-7846CF18E5D9.webp"
+  },
+  {
+    "id": "RES-WEB-B3E3618022B4",
+    "title": "Radiance Sweeping",
+    "url": "https://jason.today/radiance-sweeping-post",
+    "canonicalUrl": "https://jason.today/radiance-sweeping-post",
+    "publisher": "jason.today",
+    "authors": [
+      "Jason McGhee"
+    ],
+    "publishedAt": "2026-12-21",
+    "kind": "website",
+    "contentType": "article",
+    "category": "Tech",
+    "topics": [],
+    "reviewState": "Triaged",
+    "useState": "Reference",
+    "confidence": "Unverified",
+    "freshness": "Unknown",
+    "tags": [
+      "Rendering",
+      "Lighting"
+    ],
+    "previewImage": "assets/generated/link-previews/RES-WEB-B3E3618022B4.webp"
+  },
+  {
+    "id": "RES-WEB-4D95782E71CF",
+    "title": "第2章 RenderGraphのUnsafePassを使うべき場面",
+    "url": "https://cyberagentgameentertainment.github.io/UnityPerformanceTuningTips2026/ja/zhang-yubing-1.html",
+    "canonicalUrl": "https://cyberagentgameentertainment.github.io/UnityPerformanceTuningTips2026/ja/zhang-yubing-1.html",
+    "publisher": "サイバーエージェント ゲーム・エンターテイメント事業部",
+    "authors": [
+      "チャン ユービン"
+    ],
+    "publishedAt": "2026-11-11",
+    "kind": "website",
+    "contentType": "web-book",
+    "category": "Tech",
+    "topics": [],
+    "reviewState": "Triaged",
+    "useState": "Reference",
+    "confidence": "Unverified",
+    "freshness": "Unknown",
+    "tags": [
+      "Unity",
+      "RenderGraph",
+      "Rendering"
+    ]
+  },
+  {
+    "id": "RES-WEB-9FF16417CABE",
+    "title": "Unity6からRenderGraphを使いこなそう！応用実装編2「データの受け渡し」",
+    "url": "https://blog.sge-coretech.com/entry/2024/10/16/183856",
+    "canonicalUrl": "https://blog.sge-coretech.com/entry/2024/10/16/183856",
+    "publisher": "CORETECH ENGINEER BLOG",
+    "authors": [
+      "チャン ユービン"
+    ],
+    "publishedAt": "2024-10-16",
+    "kind": "website",
+    "contentType": "article",
+    "category": "Tech",
+    "topics": [],
+    "reviewState": "Triaged",
+    "useState": "Reference",
+    "confidence": "Unverified",
+    "freshness": "Unknown",
+    "tags": [
+      "Unity",
+      "RenderGraph",
+      "URP"
+    ],
+    "previewImage": "assets/generated/link-previews/RES-WEB-9FF16417CABE.webp"
+  },
+  {
+    "id": "RES-WEB-D439B83AE757",
+    "title": "【Unity6.3新機能】RenderGraph関連の新機能・変更点",
+    "url": "https://blog.sge-coretech.com/entry/2026/01/21/115330",
+    "canonicalUrl": "https://blog.sge-coretech.com/entry/2026/01/21/115330",
+    "publisher": "CORETECH ENGINEER BLOG",
+    "authors": [
+      "チャン ユービン"
+    ],
+    "publishedAt": "2026-01-21",
+    "kind": "website",
+    "contentType": "article",
+    "category": "Tech",
+    "topics": [],
+    "reviewState": "Triaged",
+    "useState": "Reference",
+    "confidence": "Unverified",
+    "freshness": "Unknown",
+    "tags": [
+      "Unity",
+      "RenderGraph",
+      "URP"
+    ],
+    "previewImage": "assets/generated/link-previews/RES-WEB-D439B83AE757.webp"
   }
 ]
