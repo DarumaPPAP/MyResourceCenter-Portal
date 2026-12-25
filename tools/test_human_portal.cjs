@@ -254,6 +254,13 @@ assert.equal(W.siteIconPath({canonicalUrl:'https://faß.de/article'}), 'assets/g
 assert.equal(W.linkPreviewPath({id:'RES-1',previewImage:'assets/generated/link-previews/RES-1.webp'}),'assets/generated/link-previews/RES-1.webp');
 assert.equal(W.linkPreviewPath({id:'RES-1',previewImage:'https://remote.example/card.png'}),'');
 assert.equal(W.linkPreviewPath({id:'RES-1',previewImage:'assets/generated/link-previews/RES-2.webp'}),'');
+const publicFacets = W.buildWebsiteFacets([...websiteRows, {authors:['unknown']}], facetConfig);
+assert.equal(publicFacets.sites.length, 3);
+assert.equal(publicFacets.authors.length, 3);
+assert.equal(publicFacets.sites.find(item => item.key === 'a.example').displayName, 'A Site');
+const publicSearch = W.createWebsiteSearch(websiteRows, publicFacets);
+assert.deepEqual(Array.from(publicSearch({site:'site:c.example',author:'author:carol'}), row => row.id), ['RES-6']);
+assert.deepEqual(Array.from(publicSearch({site:'site:b.example',author:'author:bob'}), row => row.id), ['RES-4','RES-5']);
 assert.deepEqual(Array.from(W.filterWebsites(websiteRows,{q:'graphics'},facetConfig),row=>row.id),['RES-1']);
 assert.equal(W.filterWebsites(websiteRows,{tag:'Unity',site:'a.example'},facetConfig).length,2);
 assert.equal(W.filterWebsites(websiteRows,{tag:'Shader',author:'alice'},facetConfig).length,2);

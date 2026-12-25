@@ -444,13 +444,21 @@ async function main() {
     await focusedWebsite.waitFor();
     await page.setViewportSize({width:1280,height:900});
     await page.locator('#category').selectOption('Tech');
-    await page.locator('#site').selectOption('__other__');
-    await page.locator('#author').selectOption('__other__');
-    await page.locator('#sort').selectOption('asc');
-    await page.waitForFunction(()=>{
-      const query=new URL(location.href).searchParams;
-      return query.get('category')==='Tech' && query.get('site')==='__other__' && query.get('author')==='__other__' && query.get('sort')==='asc';
+    const pair = await page.evaluate(async () => {
+      const {websites, 'website-facets': labels} = await window.MRCCatalog.loadMany('websites','website-facets');
+      const W = window.MRCWebsites;
+      const rows = W.presentWebsites(websites, labels);
+      const sample = rows.find(row => row.category === 'Tech' && row.siteFacet === W.OTHER &&
+        row.siteKey && row.hasOtherAuthor && row.authorKeys.some(key => key !== 'unknown'));
+      return {site:'site:' + sample.siteKey, author:'author:' + sample.authorKeys.find(key => key !== 'unknown')};
     });
+    await page.locator('#site').selectOption(pair.site);
+    await page.locator('#author').selectOption(pair.author);
+    await page.locator('#sort').selectOption('asc');
+    await page.waitForFunction(({site,author})=>{
+      const query=new URL(location.href).searchParams;
+      return query.get('category')==='Tech' && query.get('site')===site && query.get('author')===author && query.get('sort')==='asc';
+    },pair);
     const websiteCards = await page.locator('.website-card').count();
     assert.ok(websiteCards > 0 && websiteCards <= 20,'conjunctive Website filters return a paged result');
     const dates = (await page.locator('.website-published-at').allTextContents()).filter(value=>/^\d{4}-\d{2}-\d{2}$/.test(value));
