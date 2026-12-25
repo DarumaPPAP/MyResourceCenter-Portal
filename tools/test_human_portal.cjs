@@ -254,6 +254,12 @@ assert.equal(W.siteIconPath({canonicalUrl:'https://faß.de/article'}), 'assets/g
 assert.equal(W.linkPreviewPath({id:'RES-1',previewImage:'assets/generated/link-previews/RES-1.webp'}),'assets/generated/link-previews/RES-1.webp');
 assert.equal(W.linkPreviewPath({id:'RES-1',previewImage:'https://remote.example/card.png'}),'');
 assert.equal(W.linkPreviewPath({id:'RES-1',previewImage:'assets/generated/link-previews/RES-2.webp'}),'');
+const siteNames = W.buildWebsiteFacets([
+  {url:'https://www.youtube.com/watch',publisher:'Unity'},
+  {url:'https://blog.example.com',publisher:'Example Blog'},
+  {url:'https://www.sample.com',publisher:'www.sample.com'}
+]);
+assert.deepEqual(Array.from(siteNames.sites, item => item.displayName), ['Example Blog','sample','YouTube']);
 const publicFacets = W.buildWebsiteFacets([...websiteRows, {authors:['unknown']}], facetConfig);
 assert.equal(publicFacets.sites.length, 3);
 assert.equal(publicFacets.authors.length, 3);
