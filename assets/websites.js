@@ -236,6 +236,29 @@
     return value === expected ? expected : '';
   }
 
+  function buildWebsiteFacets(rows, labels = {}) {
+    const sites = new Map();
+    const authors = new Map();
+    for (const row of rows) {
+      const host = websiteHost(row);
+      if (host) sites.set(host, host);
+      for (const name of Array.isArray(row.authors) ? row.authors : []) {
+        const key = normalizeAuthor(name);
+        if (key && key !== 'unknown' && !authors.has(key)) authors.set(key, name.trim());
+      }
+    }
+
+    function options(values, overrides = []) {
+      for (const {key, displayName} of overrides) {
+        if (values.has(key)) values.set(key, displayName);
+      }
+      return Array.from(values, ([key, displayName]) => ({key, displayName}))
+        .sort((a, b) => a.displayName.localeCompare(b.displayName, 'ja'));
+    }
+
+    return {sites: options(sites, labels.sites), authors: options(authors, labels.authors)};
+  }
+
   function presentWebsites(rows, facetConfig = {}) {
     const approvedSites = new Set((facetConfig.sites || []).map(facet => facet.key));
     const approvedAuthors = new Set((facetConfig.authors || []).map(facet => facet.key));
@@ -275,8 +298,8 @@
       if (key === lastKey) return lastResult;
 
       if (!orders.has(direction)) orders.set(direction, sortByDate(entries, direction));
-      const otherSite = site === OTHER || site === 'other';
-      const otherAuthor = author === OTHER || author === 'other';
+      const otherSite = site === OTHER || filters.site === 'other';
+      const otherAuthor = author === OTHER || filters.author === 'other';
       const result = orders.get(direction).filter(({row, searchText}) =>
         (!term || searchText.includes(term)) &&
         (!category || row.category === category) &&
@@ -369,6 +392,7 @@
     OTHER,
     websiteHost,
     normalizeAuthor,
+    buildWebsiteFacets,
     presentWebsites,
     createWebsiteSearch,
     filterWebsites,
