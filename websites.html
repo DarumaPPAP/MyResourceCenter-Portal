@@ -160,7 +160,8 @@
           C.sourceCommit || C.load('manifest').then(manifest => manifest?.sourceCommit)
         ]);
         W.setSiteIconVersion(sourceCommit);
-        const {websites: rows, 'website-facets': facets} = loaded;
+        const rows = loaded.websites;
+        const facets = W.buildWebsiteFacets(rows, loaded['website-facets']);
         rowCount = rows.length;
         searchRows = W.createWebsiteSearch(rows, facets);
         const taxonomy = loaded.taxonomy || {};
@@ -170,7 +171,9 @@
         addOptions(controls.tag, tags.map(value => ({value, label:value})));
         addOptions(controls.site, (facets.sites || []).map(item => ({value:`site:${item.key}`, label:item.displayName})));
         addOptions(controls.author, (facets.authors || []).map(item => ({value:`author:${item.key}`, label:item.displayName})));
-        for (const control of [controls.site, controls.author]) {
+        for (const key of ['site', 'author']) {
+          if (!searchRows({[key]: W.OTHER}).length) continue;
+          const control = controls[key];
           const option = document.createElement('option');
           option.value = W.OTHER;
           option.textContent = 'その他';
