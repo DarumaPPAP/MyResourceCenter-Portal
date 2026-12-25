@@ -236,12 +236,47 @@
     return value === expected ? expected : '';
   }
 
+  // Shared publishing platforms and sites whose publisher is a domain or channel name.
+  const SITE_NAMES = new Map([
+    ['3dnchu.com', '3D人'],
+    ['advances.realtimerendering.com', 'Advances in Real-Time Rendering'],
+    ['cerbion.net', 'Cerbion'],
+    ['cyberagentgameentertainment.github.io', 'CyberAgent ゲーム・エンタメ'],
+    ['devblogs.microsoft.com', 'Microsoft Dev Blogs'],
+    ['dexyfex.com', 'dexyfex'],
+    ['endfield-behind-the-frame.vinluo46.chatgpt.site', 'Behind the Frame: Endfield'],
+    ['gamedev.net', 'GameDev'],
+    ['garagefarm.net', 'GarageFarm'],
+    ['jason.today', 'Jason'],
+    ['motion-reference.takayustudio.jp', 'Motion Reference'],
+    ['research.nvidia.com', 'NVIDIA Research'],
+    ['sites.google.com', 'Google Sites'],
+    ['techartnomad.tistory.com', 'TechArtNomad'],
+    ['unimul-tech.hatenablog.com', 'UniMul'],
+    ['www.4gamer.net', '4Gamer'],
+    ['www.boristhebrave.com', 'BorisTheBrave'],
+    ['www.docswell.com', 'Docswell'],
+    ['www.reddit.com', 'Reddit'],
+    ['www.shader.jp', 'Shader'],
+    ['www.unrealengine.com', 'Unreal Engine'],
+    ['www.youtube.com', 'YouTube']
+  ]);
+
+  function siteName(host, publisher) {
+    if (SITE_NAMES.has(host)) return SITE_NAMES.get(host);
+    const name = typeof publisher === 'string' ? publisher.trim() : '';
+    if (name && !/^(?:https?:\/\/|[\w.-]+\.[a-z]{2,}(?:\/|$))/i.test(name)) {
+      return name.replace(/ \(GitHub Pages\)$/, '');
+    }
+    return host.replace(/^www\./, '').split('.')[0];
+  }
+
   function buildWebsiteFacets(rows, labels = {}) {
     const sites = new Map();
     const authors = new Map();
     for (const row of rows) {
       const host = websiteHost(row);
-      if (host) sites.set(host, host);
+      if (host && !sites.has(host)) sites.set(host, siteName(host, row.publisher));
       for (const name of Array.isArray(row.authors) ? row.authors : []) {
         const key = normalizeAuthor(name);
         if (key && key !== 'unknown' && !authors.has(key)) authors.set(key, name.trim());
