@@ -1594,5 +1594,197 @@
       "URP"
     ],
     "previewImage": "assets/generated/link-previews/RES-WEB-D439B83AE757.webp"
+  },
+  {
+    "id": "RES-WEB-1FD723A9DFC9",
+    "title": "【Unity】新しいSSAOの手法「CORTAO」を実装してみた",
+    "url": "https://qiita.com/numachi0622/items/12af929e6f001352bb3a",
+    "canonicalUrl": "https://qiita.com/numachi0622/items/12af929e6f001352bb3a",
+    "publisher": "Qiita",
+    "authors": [
+      "numachi0622"
+    ],
+    "publishedAt": "2026-12-24",
+    "kind": "website",
+    "contentType": "article",
+    "category": "Tech",
+    "topics": [],
+    "reviewState": "Triaged",
+    "useState": "Reference",
+    "confidence": "Unverified",
+    "freshness": "Unknown",
+    "tags": [
+      "Unity",
+      "Rendering",
+      "Shader",
+      "PostProcessing"
+    ],
+    "previewImage": "assets/generated/link-previews/RES-WEB-1FD723A9DFC9.webp"
+  },
+  {
+    "id": "RES-WEB-AC8EFA8A9CD1",
+    "title": "Connect がブラウザで双方向ストリーミングに対応したので試してみた",
+    "url": "https://qiita.com/orange-na/items/0cf3f442920146bc0916",
+    "canonicalUrl": "https://qiita.com/orange-na/items/0cf3f442920146bc0916",
+    "publisher": "Qiita",
+    "authors": [
+      "orange-na"
+    ],
+    "publishedAt": "2026-12-13",
+    "kind": "website",
+    "contentType": "article",
+    "category": "Tech",
+    "topics": [],
+    "reviewState": "Triaged",
+    "useState": "Reference",
+    "confidence": "Unverified",
+    "freshness": "Unknown",
+    "tags": [],
+    "previewImage": "assets/generated/link-previews/RES-WEB-AC8EFA8A9CD1.webp"
+  },
+  {
+    "id": "RES-WEB-8812F5ECC6C8",
+    "title": "Unityで作るスクリーンスペースディゾルブと粒の再集合",
+    "url": "https://zenn.dev/romgameclient/articles/93a823e34b5118",
+    "canonicalUrl": "https://zenn.dev/romgameclient/articles/93a823e34b5118",
+    "publisher": "Zenn",
+    "authors": [
+      "Rom"
+    ],
+    "publishedAt": "2026-12-02",
+    "kind": "website",
+    "contentType": "article",
+    "category": "Tech",
+    "topics": [],
+    "reviewState": "Triaged",
+    "useState": "Reference",
+    "confidence": "Unverified",
+    "freshness": "Unknown",
+    "tags": [
+      "Unity",
+      "URP",
+      "Shader",
+      "ComputeShader"
+    ],
+    "previewImage": "assets/generated/link-previews/RES-WEB-8812F5ECC6C8.webp"
+  },
+  {
+    "id": "RES-WEB-3D28B8643159",
+    "title": "「AIを活用」を超えて、ゲーム開発を「AIが遂行」する環境を目指して",
+    "url": "https://tech.sumzap.co.jp/entry/from-using-ai-to-ai-driven-game-development",
+    "canonicalUrl": "https://tech.sumzap.co.jp/entry/from-using-ai-to-ai-driven-game-development",
+    "publisher": "Sumzap Engineering Blog",
+    "authors": [
+      "守田"
+    ],
+    "publishedAt": "2026-12-13",
+    "kind": "website",
+    "contentType": "article",
+    "category": "Tech",
+    "topics": [],
+    "reviewState": "Triaged",
+    "useState": "Reference",
+    "confidence": "Unverified",
+    "freshness": "Unknown",
+    "tags": [
+      "AI",
+      "AIAgent"
+    ],
+    "previewImage": "assets/generated/link-previews/RES-WEB-3D28B8643159.webp"
+  },
+  {
+    "id": "RES-WEB-9946EB04E754",
+    "title": "AI時代のゲーム開発で、品質を保ちながら開発速度を最大化するためにやっていること",
+    "url": "https://qiita.com/iida_ryota/items/6486008c147fd56ff2b3",
+    "canonicalUrl": "https://qiita.com/iida_ryota/items/6486008c147fd56ff2b3",
+    "publisher": "Qiita",
+    "authors": [
+      "iida_ryota"
+    ],
+    "publishedAt": "2026-12-21",
+    "kind": "website",
+    "contentType": "article",
+    "category": "Tech",
+    "topics": [],
+    "reviewState": "Triaged",
+    "useState": "Reference",
+    "confidence": "Unverified",
+    "freshness": "Unknown",
+    "tags": [
+      "Unity",
+      "AI"
+    ],
+    "previewImage": "assets/generated/link-previews/RES-WEB-9946EB04E754.webp"
+  },
+  {
+    "id": "RES-WEB-51ADF39BDDC1",
+    "title": "AI 駆動・マルチクラウド・モノレポな Terraform のディレクトリ構成を公開します",
+    "url": "https://qiita.com/jaramon/items/fe1b386a9380b5b90e7f",
+    "canonicalUrl": "https://qiita.com/jaramon/items/fe1b386a9380b5b90e7f",
+    "publisher": "Qiita",
+    "authors": [
+      "jaramon"
+    ],
+    "publishedAt": "2026-12-05",
+    "kind": "website",
+    "contentType": "article",
+    "category": "Tech",
+    "topics": [],
+    "reviewState": "Triaged",
+    "useState": "Reference",
+    "confidence": "Unverified",
+    "freshness": "Unknown",
+    "tags": [
+      "AI"
+    ],
+    "previewImage": "assets/generated/link-previews/RES-WEB-51ADF39BDDC1.webp"
+  },
+  {
+    "id": "RES-WEB-495AA70E4730",
+    "title": "【Unity】iPhone Duo のセーフエリアとレイアウト対応について考える",
+    "url": "https://qiita.com/mao_/items/c787cd60ce91e74dfb1f",
+    "canonicalUrl": "https://qiita.com/mao_/items/c787cd60ce91e74dfb1f",
+    "publisher": "Qiita",
+    "authors": [
+      "mao_"
+    ],
+    "publishedAt": "2026-12-23",
+    "kind": "website",
+    "contentType": "article",
+    "category": "Tech",
+    "topics": [],
+    "reviewState": "Triaged",
+    "useState": "Reference",
+    "confidence": "Unverified",
+    "freshness": "Unknown",
+    "tags": [
+      "Unity",
+      "Mobile",
+      "UI"
+    ],
+    "previewImage": "assets/generated/link-previews/RES-WEB-495AA70E4730.webp"
+  },
+  {
+    "id": "RES-WEB-351A7B104C67",
+    "title": "漫画を描くようにデザインをしよう",
+    "url": "https://note.com/noted_sloth6111/n/n19cf5a2c295c",
+    "canonicalUrl": "https://note.com/noted_sloth6111/n/n19cf5a2c295c",
+    "publisher": "note",
+    "authors": [
+      "ほげほげ"
+    ],
+    "publishedAt": "2026-12-02",
+    "kind": "website",
+    "contentType": "article",
+    "category": "Idea",
+    "topics": [],
+    "reviewState": "Triaged",
+    "useState": "Reference",
+    "confidence": "Unverified",
+    "freshness": "Unknown",
+    "tags": [
+      "UI"
+    ],
+    "previewImage": "assets/generated/link-previews/RES-WEB-351A7B104C67.webp"
   }
 ]

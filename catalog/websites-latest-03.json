@@ -1632,5 +1632,172 @@
       "Memory"
     ],
     "previewImage": "assets/generated/link-previews/RES-WEB-CD4871AC349C.webp"
+  },
+  {
+    "id": "RES-WEB-8A914302C22A",
+    "title": "現場で使える算術テンソル幾何",
+    "url": "https://note.com/japan_d2/n/n012cb44f62a7",
+    "canonicalUrl": "https://note.com/japan_d2/n/n012cb44f62a7",
+    "publisher": "note",
+    "authors": [
+      "Japan Digital Design, Inc."
+    ],
+    "publishedAt": "2026-12-21",
+    "kind": "website",
+    "contentType": "article",
+    "category": "Tech",
+    "topics": [],
+    "reviewState": "Triaged",
+    "useState": "Reference",
+    "confidence": "Unverified",
+    "freshness": "Unknown",
+    "tags": [],
+    "previewImage": "assets/generated/link-previews/RES-WEB-8A914302C22A.webp"
+  },
+  {
+    "id": "RES-WEB-8E71824A0BC7",
+    "title": "Unity エンジニアがチラ裏スクリプトこそ C#/.NET で書くべき理由",
+    "url": "https://zenn.dev/matsuataru/articles/csharp_script_for_unity_engineer_adcale_2026",
+    "canonicalUrl": "https://zenn.dev/matsuataru/articles/csharp_script_for_unity_engineer_adcale_2026",
+    "publisher": "Zenn",
+    "authors": [
+      "matsuataru"
+    ],
+    "publishedAt": "2026-12-15",
+    "kind": "website",
+    "contentType": "article",
+    "category": "Tech",
+    "topics": [],
+    "reviewState": "Triaged",
+    "useState": "Reference",
+    "confidence": "Unverified",
+    "freshness": "Unknown",
+    "tags": [
+      "Unity",
+      "C#"
+    ],
+    "previewImage": "assets/generated/link-previews/RES-WEB-8E71824A0BC7.webp"
+  },
+  {
+    "id": "RES-WEB-C2D0B7EAF3B3",
+    "title": "GitHub Actionsで擬似的に実現していた「はてなブログの予約投稿」を標準機能へ移行した話",
+    "url": "https://qiita.com/UniMul/items/85717327ad80caee855f",
+    "canonicalUrl": "https://qiita.com/UniMul/items/85717327ad80caee855f",
+    "publisher": "Qiita",
+    "authors": [
+      "UniMul"
+    ],
+    "publishedAt": "2026-12-02",
+    "kind": "website",
+    "contentType": "article",
+    "category": "Tech",
+    "topics": [],
+    "reviewState": "Triaged",
+    "useState": "Reference",
+    "confidence": "Unverified",
+    "freshness": "Unknown",
+    "tags": [
+      "GitHub"
+    ],
+    "previewImage": "assets/generated/link-previews/RES-WEB-C2D0B7EAF3B3.webp"
+  },
+  {
+    "id": "RES-WEB-83ABF162FB58",
+    "title": "C# の数式だけで作ったピアノの音でクリスマスソングを奏でる",
+    "url": "https://unimul-tech.hatenablog.com/entry/csharp-piano-synthesis-christmas",
+    "canonicalUrl": "https://unimul-tech.hatenablog.com/entry/csharp-piano-synthesis-christmas",
+    "publisher": "UniMul | Engineers' Blog",
+    "authors": [
+      "UniMul"
+    ],
+    "publishedAt": "2026-12-25",
+    "kind": "website",
+    "contentType": "article",
+    "category": "Tech",
+    "topics": [],
+    "reviewState": "Triaged",
+    "useState": "Reference",
+    "confidence": "Unverified",
+    "freshness": "Unknown",
+    "tags": [
+      "C#",
+      "Audio"
+    ],
+    "previewImage": "assets/generated/link-previews/RES-WEB-83ABF162FB58.webp"
+  },
+  {
+    "id": "RES-WEB-9C3532F4D857",
+    "title": "AIでコードの手書きが減ったのでいっそ閲覧専用の軽量自作エディタを作ってみた話",
+    "url": "https://qiita.com/Haru184/items/edb113a659e87804dfe6",
+    "canonicalUrl": "https://qiita.com/Haru184/items/edb113a659e87804dfe6",
+    "publisher": "Qiita",
+    "authors": [
+      "Haru184"
+    ],
+    "publishedAt": "2026-12-21",
+    "kind": "website",
+    "contentType": "article",
+    "category": "Tech",
+    "topics": [],
+    "reviewState": "Triaged",
+    "useState": "Reference",
+    "confidence": "Unverified",
+    "freshness": "Unknown",
+    "tags": [
+      "AI",
+      "C#",
+      "Editor"
+    ],
+    "previewImage": "assets/generated/link-previews/RES-WEB-9C3532F4D857.webp"
+  },
+  {
+    "id": "RES-WEB-81E18EE3609C",
+    "title": "UnityのOnParticleUpdateJobScheduledで落ち葉を散らかしまくろう",
+    "url": "https://zenn.dev/shiwasu/articles/50a3b0646cf8d2",
+    "canonicalUrl": "https://zenn.dev/shiwasu/articles/50a3b0646cf8d2",
+    "publisher": "Zenn",
+    "authors": [
+      "shiwasu"
+    ],
+    "publishedAt": "2026-12-16",
+    "kind": "website",
+    "contentType": "article",
+    "category": "Tech",
+    "topics": [],
+    "reviewState": "Triaged",
+    "useState": "Reference",
+    "confidence": "Unverified",
+    "freshness": "Unknown",
+    "tags": [
+      "Unity",
+      "Particle"
+    ],
+    "previewImage": "assets/generated/link-previews/RES-WEB-81E18EE3609C.webp"
+  },
+  {
+    "id": "RES-WEB-E62F1C7F1FA3",
+    "title": "Neural Texture基礎とUnityのNTCについて",
+    "url": "https://esprog.hatenablog.com/entry/2026/12/18/011023",
+    "canonicalUrl": "https://esprog.hatenablog.com/entry/2026/12/18/011023",
+    "publisher": "しゅみぷろ",
+    "authors": [
+      "unknown"
+    ],
+    "publishedAt": "2026-12-18",
+    "kind": "website",
+    "contentType": "article",
+    "category": "Tech",
+    "topics": [],
+    "reviewState": "Triaged",
+    "useState": "Reference",
+    "confidence": "Unverified",
+    "freshness": "Unknown",
+    "tags": [
+      "Unity",
+      "Texture",
+      "MachineLearning",
+      "Memory"
+    ],
+    "previewImage": "assets/generated/link-previews/RES-WEB-E62F1C7F1FA3.webp"
   }
 ]

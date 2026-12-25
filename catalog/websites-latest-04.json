@@ -1495,5 +1495,194 @@
       "URP"
     ],
     "previewImage": "assets/generated/link-previews/RES-WEB-8A86F13C5D7C.webp"
+  },
+  {
+    "id": "RES-WEB-C53A2B2DBE63",
+    "title": "Unity ParticleSystemをJobSystemで操作する 調査メモ",
+    "url": "https://zenn.dev/oroorokabu/articles/d088bea11a618e",
+    "canonicalUrl": "https://zenn.dev/oroorokabu/articles/d088bea11a618e",
+    "publisher": "Zenn",
+    "authors": [
+      "Otokami_Orokabu"
+    ],
+    "publishedAt": "2024-12-04",
+    "kind": "website",
+    "contentType": "article",
+    "category": "Tech",
+    "topics": [],
+    "reviewState": "Triaged",
+    "useState": "Reference",
+    "confidence": "Unverified",
+    "freshness": "Unknown",
+    "tags": [
+      "Unity",
+      "Particle"
+    ],
+    "previewImage": "assets/generated/link-previews/RES-WEB-C53A2B2DBE63.webp"
+  },
+  {
+    "id": "RES-WEB-693C69D15732",
+    "title": "AIコーディングエージェントで作業ごとにモデルとエフォートを振り分ける仕組みを作る（Codex / Claude Code / Grok Build）",
+    "url": "https://light11.hatenadiary.com/entry/2026/12/25/130201",
+    "canonicalUrl": "https://light11.hatenadiary.com/entry/2026/12/25/130201",
+    "publisher": "LIGHT11",
+    "authors": [
+      "unknown"
+    ],
+    "publishedAt": "2026-12-25",
+    "kind": "website",
+    "contentType": "article",
+    "category": "Tech",
+    "topics": [],
+    "reviewState": "Triaged",
+    "useState": "Reference",
+    "confidence": "Unverified",
+    "freshness": "Unknown",
+    "tags": [
+      "AI",
+      "AIAgent",
+      "LLM"
+    ],
+    "previewImage": "assets/generated/link-previews/RES-WEB-693C69D15732.webp"
+  },
+  {
+    "id": "RES-WEB-7600851B6763",
+    "title": "Unityで音声に耳で聞こえないウォーターマークを埋め込んでみる",
+    "url": "https://qiita.com/thammin/items/28c62b1ecb118d0366e5",
+    "canonicalUrl": "https://qiita.com/thammin/items/28c62b1ecb118d0366e5",
+    "publisher": "Qiita",
+    "authors": [
+      "thammin"
+    ],
+    "publishedAt": "2026-12-06",
+    "kind": "website",
+    "contentType": "article",
+    "category": "Tech",
+    "topics": [],
+    "reviewState": "Triaged",
+    "useState": "Reference",
+    "confidence": "Unverified",
+    "freshness": "Unknown",
+    "tags": [
+      "Unity",
+      "Audio"
+    ],
+    "previewImage": "assets/generated/link-previews/RES-WEB-7600851B6763.webp"
+  },
+  {
+    "id": "RES-WEB-06502A8CE3D1",
+    "title": "アニメのような動きを目指して、Unityでコマ落としを見比べてみた",
+    "url": "https://qiita.com/kamioka-zap/items/f532d4566fa512b41f53",
+    "canonicalUrl": "https://qiita.com/kamioka-zap/items/f532d4566fa512b41f53",
+    "publisher": "Qiita",
+    "authors": [
+      "kamioka-zap"
+    ],
+    "publishedAt": "2026-12-06",
+    "kind": "website",
+    "contentType": "article",
+    "category": "Tech",
+    "topics": [],
+    "reviewState": "Triaged",
+    "useState": "Reference",
+    "confidence": "Unverified",
+    "freshness": "Unknown",
+    "tags": [
+      "Unity",
+      "Animation",
+      "C#"
+    ],
+    "previewImage": "assets/generated/link-previews/RES-WEB-06502A8CE3D1.webp"
+  },
+  {
+    "id": "RES-WEB-0660851D4189",
+    "title": "クリエイターがAIで「動く要件定義」を作り、エンジニアが仕上げる ― 定型業務の自動化ツールを作った話",
+    "url": "https://qiita.com/kojima_akira/items/8b13e0609eb770a97ee2",
+    "canonicalUrl": "https://qiita.com/kojima_akira/items/8b13e0609eb770a97ee2",
+    "publisher": "Qiita",
+    "authors": [
+      "kojima_akira"
+    ],
+    "publishedAt": "2026-12-22",
+    "kind": "website",
+    "contentType": "article",
+    "category": "Tech",
+    "topics": [],
+    "reviewState": "Triaged",
+    "useState": "Reference",
+    "confidence": "Unverified",
+    "freshness": "Unknown",
+    "tags": [
+      "AI"
+    ],
+    "previewImage": "assets/generated/link-previews/RES-WEB-0660851D4189.webp"
+  },
+  {
+    "id": "RES-WEB-4A13CDABC91C",
+    "title": "UnityYAMLに向き合う話",
+    "url": "https://qiita.com/yakisabananoka/items/4ec4808dab5b7d54e7b2",
+    "canonicalUrl": "https://qiita.com/yakisabananoka/items/4ec4808dab5b7d54e7b2",
+    "publisher": "Qiita",
+    "authors": [
+      "yakisabananoka"
+    ],
+    "publishedAt": "2026-11-30",
+    "kind": "website",
+    "contentType": "article",
+    "category": "Tech",
+    "topics": [],
+    "reviewState": "Triaged",
+    "useState": "Reference",
+    "confidence": "Unverified",
+    "freshness": "Unknown",
+    "tags": [
+      "Unity",
+      "AssetManagement"
+    ],
+    "previewImage": "assets/generated/link-previews/RES-WEB-4A13CDABC91C.webp"
+  },
+  {
+    "id": "RES-WEB-EB36E0B86C89",
+    "title": "プロジェクト管理ツール Plane を AWS にセルフホストした際のまとめ",
+    "url": "https://qiita.com/kuboshun/items/d0170bc6909d897d182e",
+    "canonicalUrl": "https://qiita.com/kuboshun/items/d0170bc6909d897d182e",
+    "publisher": "Qiita",
+    "authors": [
+      "kuboshun"
+    ],
+    "publishedAt": "2026-12-14",
+    "kind": "website",
+    "contentType": "article",
+    "category": "Tech",
+    "topics": [],
+    "reviewState": "Triaged",
+    "useState": "Reference",
+    "confidence": "Unverified",
+    "freshness": "Unknown",
+    "tags": [],
+    "previewImage": "assets/generated/link-previews/RES-WEB-EB36E0B86C89.webp"
+  },
+  {
+    "id": "RES-WEB-0DEFA6B535E2",
+    "title": "MCPの認可サーバーを自前で実装して学んだ OAuth 2.1",
+    "url": "https://developers.cyberagent.co.jp/blog/archives/67779/",
+    "canonicalUrl": "https://developers.cyberagent.co.jp/blog/archives/67779/",
+    "publisher": "CyberAgent Developers Blog",
+    "authors": [
+      "kenty"
+    ],
+    "publishedAt": "2026-12-25",
+    "kind": "website",
+    "contentType": "article",
+    "category": "Tech",
+    "topics": [],
+    "reviewState": "Triaged",
+    "useState": "Reference",
+    "confidence": "Unverified",
+    "freshness": "Unknown",
+    "tags": [
+      "AIAgent"
+    ],
+    "previewImage": "assets/generated/link-previews/RES-WEB-0DEFA6B535E2.webp"
   }
 ]

@@ -1572,5 +1572,193 @@
       "URP"
     ],
     "previewImage": "assets/generated/link-previews/RES-WEB-5F74FF4B2478.webp"
+  },
+  {
+    "id": "RES-WEB-62B5C88CDDCC",
+    "title": "dotsを活用したWrike管理を試してみた話",
+    "url": "https://qiita.com/ta9mi000/items/00f07d71e4d2d312d0a7",
+    "canonicalUrl": "https://qiita.com/ta9mi000/items/00f07d71e4d2d312d0a7",
+    "publisher": "Qiita",
+    "authors": [
+      "ta9mi000"
+    ],
+    "publishedAt": "2026-12-22",
+    "kind": "website",
+    "contentType": "article",
+    "category": "Tech",
+    "topics": [],
+    "reviewState": "Triaged",
+    "useState": "Reference",
+    "confidence": "Unverified",
+    "freshness": "Unknown",
+    "tags": [
+      "AI"
+    ],
+    "previewImage": "assets/generated/link-previews/RES-WEB-62B5C88CDDCC.webp"
+  },
+  {
+    "id": "RES-WEB-E92739A4CC84",
+    "title": "常に新たなものを創り続ける姿勢こそがレベルファイブの“個性”――日野 晃博氏が語るIP創造術【CEDEC+KYUSHU 2026】",
+    "url": "https://gamemakers.jp/article/2026_12_25_153060/",
+    "canonicalUrl": "https://gamemakers.jp/article/2026_12_25_153060/",
+    "publisher": "ゲームメーカーズ",
+    "authors": [
+      "浜井 智史"
+    ],
+    "publishedAt": "2026-12-25",
+    "kind": "website",
+    "contentType": "article",
+    "category": "Idea",
+    "topics": [],
+    "reviewState": "Triaged",
+    "useState": "Reference",
+    "confidence": "Unverified",
+    "freshness": "Unknown",
+    "tags": [],
+    "previewImage": "assets/generated/link-previews/RES-WEB-E92739A4CC84.webp"
+  },
+  {
+    "id": "RES-WEB-F6EA21CC2746",
+    "title": "キャラクターモデルの可愛いについて考える",
+    "url": "https://zenn.dev/hello_5246/articles/badf0587d70ccc",
+    "canonicalUrl": "https://zenn.dev/hello_5246/articles/badf0587d70ccc",
+    "publisher": "Zenn",
+    "authors": [
+      "hello_5246"
+    ],
+    "publishedAt": "2026-12-20",
+    "kind": "website",
+    "contentType": "article",
+    "category": "Idea",
+    "topics": [],
+    "reviewState": "Triaged",
+    "useState": "Reference",
+    "confidence": "Unverified",
+    "freshness": "Unknown",
+    "tags": [
+      "Mesh"
+    ],
+    "previewImage": "assets/generated/link-previews/RES-WEB-F6EA21CC2746.webp"
+  },
+  {
+    "id": "RES-WEB-D710DC0FDDA5",
+    "title": "AIのコード調査や提案を自分の判断につなげる「計画書作業フロー」を考えてみた",
+    "url": "https://qiita.com/reo_chocsar/items/c4c37f7cd648b6527e4b",
+    "canonicalUrl": "https://qiita.com/reo_chocsar/items/c4c37f7cd648b6527e4b",
+    "publisher": "Qiita",
+    "authors": [
+      "reo_chocsar"
+    ],
+    "publishedAt": "2026-12-14",
+    "kind": "website",
+    "contentType": "article",
+    "category": "Tech",
+    "topics": [],
+    "reviewState": "Triaged",
+    "useState": "Reference",
+    "confidence": "Unverified",
+    "freshness": "Unknown",
+    "tags": [
+      "Unity",
+      "AI"
+    ],
+    "previewImage": "assets/generated/link-previews/RES-WEB-D710DC0FDDA5.webp"
+  },
+  {
+    "id": "RES-WEB-6E07B082CEF9",
+    "title": "XREAL AURAでバーチャルキャラクターと同じ空間を共有する",
+    "url": "https://donabenabe.hatenablog.com/entry/XREALAURAwithCharacter",
+    "canonicalUrl": "https://donabenabe.hatenablog.com/entry/XREALAURAwithCharacter",
+    "publisher": "土鍋で雑多煮",
+    "authors": [
+      "unknown"
+    ],
+    "publishedAt": "2026-12-20",
+    "kind": "website",
+    "contentType": "article",
+    "category": "Tech",
+    "topics": [],
+    "reviewState": "Triaged",
+    "useState": "Reference",
+    "confidence": "Unverified",
+    "freshness": "Unknown",
+    "tags": [
+      "Unity",
+      "Rendering"
+    ],
+    "previewImage": "assets/generated/link-previews/RES-WEB-6E07B082CEF9.webp"
+  },
+  {
+    "id": "RES-WEB-0B04BF2F115A",
+    "title": "Unity 7.0 Alpha の C# 開発環境を試す | Yucchiy's Note",
+    "url": "https://blog.yucchiy.com/2026/12/unity7-alpha-csharp-dev-environment",
+    "canonicalUrl": "https://blog.yucchiy.com/2026/12/unity7-alpha-csharp-dev-environment",
+    "publisher": "Yucchiy's Note",
+    "authors": [
+      "向井 祐一郎"
+    ],
+    "publishedAt": "2026-12-02",
+    "kind": "website",
+    "contentType": "article",
+    "category": "Tech",
+    "topics": [],
+    "reviewState": "Triaged",
+    "useState": "Reference",
+    "confidence": "Unverified",
+    "freshness": "Unknown",
+    "tags": [
+      "Unity",
+      "C#",
+      "Editor"
+    ],
+    "previewImage": "assets/generated/link-previews/RES-WEB-0B04BF2F115A.webp"
+  },
+  {
+    "id": "RES-WEB-AC0FDD7818C6",
+    "title": "MySQL・PostgreSQL・TiDB・DSQL・SpannerでゲームサーバーのDBアクセスを最適化してみた",
+    "url": "https://qiita.com/kaz2ngt/items/10deb0561b1244231300",
+    "canonicalUrl": "https://qiita.com/kaz2ngt/items/10deb0561b1244231300",
+    "publisher": "Qiita",
+    "authors": [
+      "kaz2ngt"
+    ],
+    "publishedAt": "2026-12-13",
+    "kind": "website",
+    "contentType": "article",
+    "category": "Tech",
+    "topics": [],
+    "reviewState": "Triaged",
+    "useState": "Reference",
+    "confidence": "Unverified",
+    "freshness": "Unknown",
+    "tags": [
+      "Optimization",
+      "Performance"
+    ],
+    "previewImage": "assets/generated/link-previews/RES-WEB-AC0FDD7818C6.webp"
+  },
+  {
+    "id": "RES-WEB-3A966ECCD37B",
+    "title": "みんなも作ろう、自分用AIダッシュボード",
+    "url": "https://qiita.com/ref3000/items/8849c4d92eedda0da2b9",
+    "canonicalUrl": "https://qiita.com/ref3000/items/8849c4d92eedda0da2b9",
+    "publisher": "Qiita",
+    "authors": [
+      "ref3000"
+    ],
+    "publishedAt": "2026-12-16",
+    "kind": "website",
+    "contentType": "article",
+    "category": "Tech",
+    "topics": [],
+    "reviewState": "Triaged",
+    "useState": "Reference",
+    "confidence": "Unverified",
+    "freshness": "Unknown",
+    "tags": [
+      "AI",
+      "AIAgent"
+    ],
+    "previewImage": "assets/generated/link-previews/RES-WEB-3A966ECCD37B.webp"
   }
 ]
