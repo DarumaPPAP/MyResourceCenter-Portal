@@ -1799,5 +1799,55 @@
       "Memory"
     ],
     "previewImage": "assets/generated/link-previews/RES-WEB-E62F1C7F1FA3.webp"
+  },
+  {
+    "id": "RES-WEB-3289C70B3FE3",
+    "title": "Go で JIT 実装することでいい感じに速くなるかを検証してみた",
+    "url": "https://qiita.com/KatsuyaKawabe/items/4f69fa45baf5b5dab133",
+    "canonicalUrl": "https://qiita.com/KatsuyaKawabe/items/4f69fa45baf5b5dab133",
+    "publisher": "Qiita",
+    "authors": [
+      "KatsuyaKawabe"
+    ],
+    "publishedAt": "2026-12-14",
+    "kind": "website",
+    "contentType": "article",
+    "category": "Tech",
+    "topics": [],
+    "reviewState": "Triaged",
+    "useState": "Reference",
+    "confidence": "Unverified",
+    "freshness": "Unknown",
+    "tags": [
+      "Performance",
+      "Optimization"
+    ],
+    "previewImage": "assets/generated/link-previews/RES-WEB-3289C70B3FE3.webp"
+  },
+  {
+    "id": "RES-WEB-1827DE668E29",
+    "title": "Unity HLSL ハッシュとノイズの関数集 — コピペ用にまとめた自分用備忘録",
+    "url": "https://qiita.com/YYYGame/items/7333b2857bf0024a972e",
+    "canonicalUrl": "https://qiita.com/YYYGame/items/7333b2857bf0024a972e",
+    "publisher": "Qiita",
+    "authors": [
+      "YYYGame"
+    ],
+    "publishedAt": "2026-12-14",
+    "kind": "website",
+    "contentType": "article",
+    "category": "Tech",
+    "topics": [],
+    "reviewState": "Triaged",
+    "useState": "Reference",
+    "confidence": "Unverified",
+    "freshness": "Unknown",
+    "tags": [
+      "Unity",
+      "Shader",
+      "URP",
+      "Rendering"
+    ],
+    "previewImage": "assets/generated/link-previews/RES-WEB-1827DE668E29.webp"
   }
 ]

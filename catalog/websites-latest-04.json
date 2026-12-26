@@ -1684,5 +1684,59 @@
       "AIAgent"
     ],
     "previewImage": "assets/generated/link-previews/RES-WEB-0DEFA6B535E2.webp"
+  },
+  {
+    "id": "RES-WEB-0DF8FAB0313A",
+    "title": "Unity 6.6 Content Directories でアセット基盤を組んで分かった、うまくハマった点と課題に感じた点",
+    "url": "https://zenn.dev/watabe_h/articles/unity-content-directories-asset",
+    "canonicalUrl": "https://zenn.dev/watabe_h/articles/unity-content-directories-asset",
+    "publisher": "Zenn",
+    "authors": [
+      "わたべ"
+    ],
+    "publishedAt": "2026-12-15",
+    "kind": "website",
+    "contentType": "article",
+    "category": "Tech",
+    "topics": [],
+    "reviewState": "Triaged",
+    "useState": "Reference",
+    "confidence": "Unverified",
+    "freshness": "Unknown",
+    "tags": [
+      "Unity",
+      "AssetManagement",
+      "Load",
+      "Memory",
+      "Build"
+    ],
+    "previewImage": "assets/generated/link-previews/RES-WEB-0DF8FAB0313A.webp"
+  },
+  {
+    "id": "RES-WEB-65CE8BD4EDC6",
+    "title": "トゥーン調キャラクターの雨天表現",
+    "url": "https://tech.sumzap.co.jp/entry/toon-character-rainy-look",
+    "canonicalUrl": "https://tech.sumzap.co.jp/entry/toon-character-rainy-look",
+    "publisher": "Sumzap Engineering Blog",
+    "authors": [
+      "unknown"
+    ],
+    "publishedAt": "2026-12-15",
+    "kind": "website",
+    "contentType": "article",
+    "category": "Tech",
+    "topics": [],
+    "reviewState": "Triaged",
+    "useState": "Reference",
+    "confidence": "Unverified",
+    "freshness": "Unknown",
+    "tags": [
+      "Unity",
+      "URP",
+      "Shader",
+      "Rendering",
+      "Lighting"
+    ],
+    "previewImage": "assets/generated/link-previews/RES-WEB-65CE8BD4EDC6.webp"
   }
 ]

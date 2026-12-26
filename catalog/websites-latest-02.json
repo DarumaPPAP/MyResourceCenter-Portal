@@ -1786,5 +1786,31 @@
       "UI"
     ],
     "previewImage": "assets/generated/link-previews/RES-WEB-351A7B104C67.webp"
+  },
+  {
+    "id": "RES-WEB-0235CEBE80EA",
+    "title": "What happens when you run a CUDA kernel",
+    "url": "https://fergusfinn.com/blog/what-happens-when-you-run-a-gpu-kernel/",
+    "canonicalUrl": "https://fergusfinn.com/blog/what-happens-when-you-run-a-gpu-kernel/",
+    "publisher": "Fergus Finn",
+    "authors": [
+      "unknown"
+    ],
+    "publishedAt": "2026-06-29",
+    "kind": "website",
+    "contentType": "article",
+    "category": "Tech",
+    "topics": [],
+    "reviewState": "Triaged",
+    "useState": "Reference",
+    "confidence": "Unverified",
+    "freshness": "Unknown",
+    "tags": [
+      "NVIDIA",
+      "C++",
+      "Performance",
+      "Memory"
+    ],
+    "previewImage": "assets/generated/link-previews/RES-WEB-0235CEBE80EA.webp"
   }
 ]

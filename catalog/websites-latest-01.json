@@ -1760,5 +1760,29 @@
       "AIAgent"
     ],
     "previewImage": "assets/generated/link-previews/RES-WEB-3A966ECCD37B.webp"
+  },
+  {
+    "id": "RES-WEB-5CFA191BA55A",
+    "title": "UnityのBGM・SE基盤を作成してみる",
+    "url": "https://qiita.com/mittan1330/items/23d22b023ffb7ec3c112",
+    "canonicalUrl": "https://qiita.com/mittan1330/items/23d22b023ffb7ec3c112",
+    "publisher": "Qiita",
+    "authors": [
+      "mittan1330"
+    ],
+    "publishedAt": "2026-12-13",
+    "kind": "website",
+    "contentType": "article",
+    "category": "Tech",
+    "topics": [],
+    "reviewState": "Triaged",
+    "useState": "Reference",
+    "confidence": "Unverified",
+    "freshness": "Unknown",
+    "tags": [
+      "Unity",
+      "Audio"
+    ],
+    "previewImage": "assets/generated/link-previews/RES-WEB-5CFA191BA55A.webp"
   }
 ]
