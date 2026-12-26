@@ -2090,5 +2090,19 @@
       "C#",
       "Audio"
     ]
+  },
+  {
+    "id": "RES-REPO-29611DAC95ED",
+    "title": "keijiro/astra-char-motion",
+    "url": "https://github.com/keijiro/astra-char-motion",
+    "canonicalUrl": "https://github.com/keijiro/astra-char-motion",
+    "kind": "repository",
+    "topics": [],
+    "reviewState": "Inbox",
+    "useState": "Reference",
+    "tags": [
+      "Animation",
+      "AI"
+    ]
   }
 ]
