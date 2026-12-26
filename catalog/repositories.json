@@ -127,5 +127,21 @@
     "topics": [
       "Unity 6 / AudioSource pooling / ScriptableObject Audio Cue / 3D audio distance culling / fade / concurrency control"
     ]
+  },
+  {
+    "id": "RES-REPO-29611DAC95ED",
+    "kind": "repository",
+    "title": "keijiro/astra-char-motion",
+    "url": "https://github.com/keijiro/astra-char-motion",
+    "canonicalUrl": "https://github.com/keijiro/astra-char-motion",
+    "tags": [
+      "Animation",
+      "AI"
+    ],
+    "reviewState": "Inbox",
+    "useState": "Reference",
+    "confidence": "Unverified",
+    "freshness": "Unknown",
+    "topics": []
   }
 ]

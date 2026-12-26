@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.6.0",
-  "sourceCommit": "475c3ff5d86f7707c4dc1eecd24675dde21e5596",
-  "generatedAt": "2026-12-26T14:25:07.750597+00:00",
+  "sourceCommit": "2519dfa69a89c9eda5a6f3d7ae296e5ddd50826f",
+  "generatedAt": "2026-12-26T14:29:31.499179+00:00",
   "counts": {
-    "resources": 409,
+    "resources": 410,
     "websites": 300,
     "website-facets": 7,
     "documents": 100,
@@ -11,6 +11,6 @@
     "relations": 23,
     "collections": 12,
     "document-presentation": 102,
-    "repositories": 7
+    "repositories": 8
   }
 }
