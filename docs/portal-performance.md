@@ -78,6 +78,12 @@ Home の診断用 JSON Parse は 8.1 → 0.8 ms。起動時の Script Evaluation
 - [1,000 件の Before](portal-performance/1000-before-no-preference.trace.json.gz) ／ [1,000 件の After](portal-performance/1000-after-no-preference.trace.json.gz)
 - [5,000 件の Before](portal-performance/5000-before-no-preference.trace.json.gz) ／ [5,000 件の After](portal-performance/5000-after-no-preference.trace.json.gz)
 
+## 次の変更を比較するときの判定手順
+
+1. 変更前の版で遅い操作を再現し、主指標と守るべき挙動を先に選ぶ。検索なら同じ Catalog・検索語・Filter で件数、表示順、ページ送りと戻る操作後の状態を照合する。結果の描画漏れや取得失敗を高速化に含めない。
+2. 同じデータ規模・端末条件・Motion 設定で初回と再訪を別々に集計する。通常試行の中央値・範囲と有効試行数を比べ、順序で優劣が逆転する場合は判断を保留する。診断用の Trace は原因の切り分けに使い、通常試行の分布に混ぜない。
+3. 例えばクリック処理を短縮した場合、表示完了までの待ちや起動時の JS ヒープに負担が移っていないか確認する。複数案を試した場合は最初の比較元と最終候補の差を示し、試行ごとの改善率を足し合わせない。
+
 ## 再実行
 
 リポジトリのルートで依存を入れ、未使用のディレクトリへ出力する。Chromium をインストール済みの場合は `PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH` を指定できる。
