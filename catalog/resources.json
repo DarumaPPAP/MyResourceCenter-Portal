@@ -2104,5 +2104,20 @@
       "Animation",
       "AI"
     ]
+  },
+  {
+    "id": "RES-REPO-8C8D3AE87736",
+    "title": "keijiro/exmod — Expired Modernity",
+    "url": "https://github.com/keijiro/exmod",
+    "canonicalUrl": "https://github.com/keijiro/exmod",
+    "kind": "repository",
+    "topics": [],
+    "reviewState": "Inbox",
+    "useState": "Reference",
+    "tags": [
+      "Rendering",
+      "AIAgent",
+      "AI"
+    ]
   }
 ]
