@@ -1738,5 +1738,29 @@
       "Lighting"
     ],
     "previewImage": "assets/generated/link-previews/RES-WEB-65CE8BD4EDC6.webp"
+  },
+  {
+    "id": "RES-WEB-962B58FE1830",
+    "title": "【社内イベント】13人が自作レイトレーサーを披露。「レイトレース合宿」最終発表会レポート",
+    "url": "https://tech.spark-creative.co.jp/entry/2026/12/28/112253",
+    "canonicalUrl": "https://tech.spark-creative.co.jp/entry/2026/12/28/112253",
+    "publisher": "SPARK CREATIVE Tech Blog",
+    "authors": [
+      "広本"
+    ],
+    "publishedAt": "2026-12-28",
+    "kind": "website",
+    "contentType": "article",
+    "category": "Tech",
+    "topics": [],
+    "reviewState": "Triaged",
+    "useState": "Reference",
+    "confidence": "Unverified",
+    "freshness": "Unknown",
+    "tags": [
+      "RayTracing",
+      "Rendering"
+    ],
+    "previewImage": "assets/generated/link-previews/RES-WEB-962B58FE1830.webp"
   }
 ]

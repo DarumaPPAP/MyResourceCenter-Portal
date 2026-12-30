@@ -1784,5 +1784,55 @@
       "Audio"
     ],
     "previewImage": "assets/generated/link-previews/RES-WEB-5CFA191BA55A.webp"
+  },
+  {
+    "id": "RES-WEB-B965E3117583",
+    "title": "Unityコンピュートシェーダー入門 #1：コンピュートシェーダーとは",
+    "url": "https://zenn.dev/kei013144/articles/3db675afe10946",
+    "canonicalUrl": "https://zenn.dev/kei013144/articles/3db675afe10946",
+    "publisher": "Zenn",
+    "authors": [
+      "kei013144"
+    ],
+    "publishedAt": "2026-12-27",
+    "kind": "website",
+    "contentType": "article",
+    "category": "Tech",
+    "topics": [],
+    "reviewState": "Triaged",
+    "useState": "Reference",
+    "confidence": "Unverified",
+    "freshness": "Unknown",
+    "tags": [
+      "Unity",
+      "ComputeShader"
+    ],
+    "previewImage": "assets/generated/link-previews/RES-WEB-B965E3117583.webp"
+  },
+  {
+    "id": "RES-WEB-336B83F8A516",
+    "title": "CUDA C++ Best Practices Guide 13.5",
+    "url": "https://docs.nvidia.com/cuda/cuda-c-best-practices-guide/index.html",
+    "canonicalUrl": "https://docs.nvidia.com/cuda/cuda-c-best-practices-guide/index.html",
+    "publisher": "NVIDIA",
+    "authors": [
+      "NVIDIA Corporation"
+    ],
+    "publishedAt": "2026-12-03",
+    "kind": "website",
+    "contentType": "documentation",
+    "category": "Tech",
+    "topics": [],
+    "reviewState": "Triaged",
+    "useState": "Reference",
+    "confidence": "Unverified",
+    "freshness": "Unknown",
+    "tags": [
+      "NVIDIA",
+      "C++",
+      "Optimization",
+      "Performance",
+      "Memory"
+    ]
   }
 ]

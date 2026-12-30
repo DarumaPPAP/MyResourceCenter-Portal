@@ -143,5 +143,22 @@
     "confidence": "Unverified",
     "freshness": "Unknown",
     "topics": []
+  },
+  {
+    "id": "RES-REPO-8C8D3AE87736",
+    "kind": "repository",
+    "title": "keijiro/exmod — Expired Modernity",
+    "url": "https://github.com/keijiro/exmod",
+    "canonicalUrl": "https://github.com/keijiro/exmod",
+    "tags": [
+      "Rendering",
+      "AIAgent",
+      "AI"
+    ],
+    "reviewState": "Inbox",
+    "useState": "Reference",
+    "confidence": "Unverified",
+    "freshness": "Unknown",
+    "topics": []
   }
 ]

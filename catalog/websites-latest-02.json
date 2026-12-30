@@ -1812,5 +1812,29 @@
       "Memory"
     ],
     "previewImage": "assets/generated/link-previews/RES-WEB-0235CEBE80EA.webp"
+  },
+  {
+    "id": "RES-WEB-2E19471C6CDF",
+    "title": "パストレーシング専用のオープンソースゲームエンジン「RayEngine」、アルファ版が提供中。今週のゲーム開発関連ツールまとめ",
+    "url": "https://gamemakers.jp/article/2026_12_26_155789/",
+    "canonicalUrl": "https://gamemakers.jp/article/2026_12_26_155789/",
+    "publisher": "ゲームメーカーズ",
+    "authors": [
+      "unknown"
+    ],
+    "publishedAt": "2026-12-26",
+    "kind": "website",
+    "contentType": "article",
+    "category": "Tech",
+    "topics": [],
+    "reviewState": "Triaged",
+    "useState": "Reference",
+    "confidence": "Unverified",
+    "freshness": "Unknown",
+    "tags": [
+      "Rendering",
+      "RayTracing"
+    ],
+    "previewImage": "assets/generated/link-previews/RES-WEB-2E19471C6CDF.webp"
   }
 ]

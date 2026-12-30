@@ -1849,5 +1849,29 @@
       "Rendering"
     ],
     "previewImage": "assets/generated/link-previews/RES-WEB-1827DE668E29.webp"
+  },
+  {
+    "id": "RES-WEB-3B4D821946C8",
+    "title": "『シャドバWB』の2D演出はいかに心地よいゲーム体験を生み出すか。Cygamesの“アニメーションデザイナー”の職務を解説した「CEDEC+KYUSHU 2026」講演資料が公開",
+    "url": "https://gamemakers.jp/article/2026_12_28_156137/",
+    "canonicalUrl": "https://gamemakers.jp/article/2026_12_28_156137/",
+    "publisher": "ゲームメーカーズ",
+    "authors": [
+      "unknown"
+    ],
+    "publishedAt": "2026-12-28",
+    "kind": "website",
+    "contentType": "article",
+    "category": "Idea",
+    "topics": [],
+    "reviewState": "Triaged",
+    "useState": "Reference",
+    "confidence": "Unverified",
+    "freshness": "Unknown",
+    "tags": [
+      "Animation",
+      "UI"
+    ],
+    "previewImage": "assets/generated/link-previews/RES-WEB-3B4D821946C8.webp"
   }
 ]
